@@ -1,0 +1,2 @@
+source,path,url,sha256,bytes,retrieved_at,licence
+calendars,uk_bank_holidays.json,https://www.gov.uk/bank-holidays.json,d699abfad684b428392302cd9f3fd32f3550ff11ede9e6870954e5ea9046dd2c,20070,2026-12-26T06:31:56+00:00,Open Government Licence v3.0
