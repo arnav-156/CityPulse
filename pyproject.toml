@@ -15,12 +15,11 @@ dependencies = [
   "requests",
   "scikit-learn",
   "scipy",
-  "statsmodels",
   "uvicorn",
 ]
 
 [dependency-groups]
-dev = ["pytest", "pytest-xdist", "ruff", "mypy", "httpx", "matplotlib"]
+dev = ["pytest", "ruff", "httpx", "matplotlib"]
 
 [project.scripts]
 citypulse = "citypulse.cli:main"
