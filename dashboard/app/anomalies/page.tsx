@@ -80,6 +80,7 @@ export default function Anomalies() {
             { key: "pr_auc", name: "PR-AUC", n: true, show: (r) => `${num(r.pr_auc, 3)} (${r.pr_auc_ci95.map((v: number) => num(v, 3)).join("–")})` },
             { key: "base_rate", name: "By chance", n: true, show: (r) => num(r.base_rate, 3) },
             { key: "events_detected", name: "Events flagged", n: true, show: (r) => `${r.events_detected} of ${r.events}` },
+            { key: "events_expected_by_chance", name: "Flagged by chance", n: true, show: (r) => num(r.events_expected_by_chance, 1) },
             { key: "precision_lower_bound", name: "Precision, at least", n: true, show: (r) => `${num(r.precision_lower_bound * 100)}%` },
             { key: "unlabelled_alarms_per_site_week", name: "Other alarms per sensor-week", n: true, show: (r) => num(r.unlabelled_alarms_per_site_week, 2) }]} />
         </Card>

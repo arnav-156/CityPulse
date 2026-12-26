@@ -74,3 +74,4 @@ summary { cursor: pointer; color: var(--muted); font-size: 13px; }
   body { background: #fff; }
   .card { break-inside: avoid; }
 }
+.keep { white-space: nowrap; }

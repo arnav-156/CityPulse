@@ -4,6 +4,9 @@ Run with: uvicorn citypulse.api:app --port 8000
 """
 
 import json
+import threading
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager, suppress
 from datetime import date
 from functools import cache
 from typing import Annotated, Literal
@@ -20,7 +23,20 @@ from citypulse.experiments.common import forecast, panel
 from citypulse.ingestion.fastag import CLASSES
 from citypulse.paths import ARTIFACTS
 
-app = FastAPI(title="CityPulse", version="0.1.0", description=__doc__)
+
+@asynccontextmanager
+async def warm_up(_app: FastAPI) -> AsyncIterator[None]:
+    """Load the tables in the background, so the first visitor does not wait for them."""
+
+    def load() -> None:
+        with suppress(FileNotFoundError):  # tables not built: each request then says so
+            expected(), signatures(), toll(), panel("speed_mph")
+
+    threading.Thread(target=load, daemon=True).start()
+    yield
+
+
+app = FastAPI(title="CityPulse", version="0.1.0", description=__doc__, lifespan=warm_up)
 RESULTS = {p.stem for p in (ARTIFACTS / "metrics").glob("*.json")}
 
 
@@ -31,7 +47,7 @@ def not_built(_request: object, exc: FileNotFoundError) -> JSONResponse:
 
 def rows(df: pd.DataFrame, digits: int = 4) -> list[dict]:
     """JSON-safe rows: NaN becomes null, times become ISO strings."""
-    return json.loads(df.round(digits).to_json(orient="records", date_format="iso"))
+    return json.loads(df.to_json(orient="records", date_format="iso", double_precision=digits))
 
 
 @cache
@@ -48,7 +64,10 @@ def signatures() -> pd.DataFrame:
 
 @cache
 def toll() -> pd.DataFrame:
-    return store.load("fastag")
+    d = store.load("fastag")
+    ro = d.ro.str.strip()
+    d["ro"] = ro.str[:1].str.upper() + ro.str[1:]  # reports write both "varanasi" and "Varanasi"
+    return d
 
 
 @app.get("/health")
@@ -154,7 +173,7 @@ def plazas() -> list[dict]:
 @app.get("/api/regions")
 def regions() -> list[str]:
     d = toll()
-    n = d[d.month == d.month.max()].groupby(d.ro.str.strip()).size()
+    n = d[d.month == d.month.max()].groupby("ro").size()
     return sorted(n.index[(n >= 5) & (n.index != "") & (n.index != "0")])
 
 
@@ -162,7 +181,7 @@ def regions() -> list[str]:
 def region_report(region: str, basis: Literal["car", "total"] = "total") -> dict:
     """Monthly picture of one regional office, using plazas present in both compared years."""
     d = toll()
-    d = d[d.ro.str.strip() == region]
+    d = d[d.ro == region]
     if d.empty:
         raise HTTPException(404, f"unknown region {region}")
     last = d.month.max()

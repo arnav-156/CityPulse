@@ -40,9 +40,9 @@ function Kumbh({ k }: { k: Row }) {
   const feb = k.main.find((r: Row) => r.vehicle === "car" && r.month === "2025-02");
   return (
     <>
-      <Card title={`Maha Kumbh 2025: car traffic within 100 km rose ${pct(rel(feb.estimate))} in February`} text={`Against November and December, minus the same seasonal change in other years and at plazas over 600 km away. 95% range ${range(feb)}. The festival ran from 13 January to 26 February 2025.`}>
+      <Card title={`Maha Kumbh 2025: car traffic within 100 km rose ${num(rel(feb.estimate) * 100)}% in February`} text={`Against November and December, minus the same seasonal change in other years and at plazas over 600 km away. 95% range ${range(feb)}. The festival ran from 13 January to 26 February 2025.`}>
         <Chart build={build} label="Change in car traffic by distance from Prayagraj" table={{ rows: rings, columns: [
-          { key: "month", name: "Month" }, { key: "km", name: "Distance, km", show: name }, { key: "mean", name: "Mean change", n: true, show: (r) => pct(rel(r.mean)) },
+          { key: "month", name: "Month", show: (r) => <span className="keep">{r.month}</span> }, { key: "km", name: "Distance, km", show: name }, { key: "mean", name: "Mean change", n: true, show: (r) => pct(rel(r.mean)) },
           { key: "median", name: "Median change", n: true, show: (r) => pct(rel(r.median)) }, { key: "plazas", name: "Plazas", n: true }] }} />
       </Card>
       <Card title="Where cars increased in February 2025" text="Each circle is a toll plaza. Bigger means a bigger change against its own usual pattern. Other local causes, such as a new road, also show up here.">
@@ -55,7 +55,7 @@ function Kumbh({ k }: { k: Row }) {
       </Card>
       <div className="grid">
         <Card title="By vehicle class, within 100 km" text="Heavy trucks fell while cars rose, which fits diversions and entry limits. The counts alone cannot confirm that reason.">
-          <Table rows={k.main} columns={[{ key: "vehicle", name: "Class", show: (r) => VEHICLES[r.vehicle] }, { key: "month", name: "Month" },
+          <Table rows={k.main} columns={[{ key: "vehicle", name: "Class", show: (r) => VEHICLES[r.vehicle] }, { key: "month", name: "Month", show: (r) => <span className="keep">{r.month}</span> },
             { key: "e", name: "Change", n: true, show: (r) => pct(rel(r.estimate)) }, { key: "ci", name: "95% range", n: true, show: range }, { key: "p", name: "p", n: true, show: (r) => pval(r.p_value) }]} />
         </Card>
         <Card title="Would this method find an effect anywhere?" text="The same calculation for February in years without a Maha Kumbh should find nothing.">
@@ -108,7 +108,7 @@ export default function Impact() {
       ) : <Pending of={[f]} />}
       {e.data ? <England e={e.data} /> : <Pending of={[e]} />}
       {r.data ? (
-        <Card title="What coarser data hide" text="The same English events, estimated from daily, weekly and monthly totals.">
+        <Card title="What coarser data hide" text="The same English events, estimated from daily, weekly and monthly totals. Only daily counts show the Grand Prix. The last row compares with the same month of other years, which held the event too, so that comparison cancels it.">
           <Table rows={r.data.summary} columns={[{ key: "resolution", name: "Totals by" }, { key: "events", name: "Events", n: true },
             { key: "detected_5pct", name: "Found at p < 0.05", n: true }, { key: "a", name: "Typical change", n: true, show: (x) => pct(rel(x.median_abs_effect), 1) },
             { key: "s", name: "Change divided by noise", n: true, show: (x) => num(x.median_signal_to_noise, 2) }]} />

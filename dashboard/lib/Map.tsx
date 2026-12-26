@@ -1,7 +1,10 @@
 "use client";
-import maplibregl, { type ExpressionSpecification } from "maplibre-gl";
+import { type ExpressionSpecification, Map as GlMap, NavigationControl, Popup, setWorkerUrl } from "maplibre-gl";
 import { useEffect, useRef, useState } from "react";
 import type { Row } from "./ui";
+
+// The bundler does not serve the library's worker file, so `npm run worker` copies it to public/.
+setWorkerUrl("/maplibre-gl-worker.mjs");
 
 // OpenFreeMap: free vector tiles, no key. Data: OpenStreetMap contributors.
 const STYLE = (dark: boolean) => `https://tiles.openfreemap.org/styles/${dark ? "dark" : "positron"}`;
@@ -13,9 +16,9 @@ export default function PointMap({ points, center, zoom, label, onPick }: {
   const box = useRef<HTMLDivElement>(null);
   const [failed, setFailed] = useState(false);
   useEffect(() => {
-    let map: maplibregl.Map;
+    let map: GlMap;
     try {
-      map = new maplibregl.Map({
+      map = new GlMap({
         container: box.current!, center, zoom, cooperativeGestures: true,
         style: STYLE(matchMedia("(prefers-color-scheme: dark)").matches),
       });
@@ -23,8 +26,8 @@ export default function PointMap({ points, center, zoom, label, onPick }: {
       setFailed(true); // no WebGL
       return;
     }
-    map.addControl(new maplibregl.NavigationControl({ showCompass: false }));
-    const popup = new maplibregl.Popup({ closeButton: false, closeOnClick: false, offset: 8 });
+    map.addControl(new NavigationControl({ showCompass: false }));
+    const popup = new Popup({ closeButton: false, closeOnClick: false, offset: 8 });
     map.on("load", () => {
       map.addSource("points", {
         type: "geojson",
