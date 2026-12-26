@@ -492,7 +492,8 @@
    "percent_change": -30.6411,
    "speed_estimate": -0.3324,
    "speed_p": 0.0002,
-   "p_bh": 0.0014
+   "p_bh": 0.0014,
+   "speed_p_bh": 0.0014
   },
   {
    "event_name": "Creamfields",
@@ -508,7 +509,8 @@
    "percent_change": 2.0737,
    "speed_estimate": -0.0333,
    "speed_p": 0.0124,
-   "p_bh": 0.5764
+   "p_bh": 0.5764,
+   "speed_p_bh": 0.0174
   },
   {
    "event_name": "Download Festival",
@@ -524,7 +526,8 @@
    "percent_change": 2.809,
    "speed_estimate": -0.0209,
    "speed_p": 0.0004,
-   "p_bh": 0.3894
+   "p_bh": 0.3894,
+   "speed_p_bh": 0.0014
   },
   {
    "event_name": "Glastonbury Festival",
@@ -540,7 +543,8 @@
    "percent_change": -6.5479,
    "speed_estimate": -0.0049,
    "speed_p": 0.2914,
-   "p_bh": 0.245
+   "p_bh": 0.245,
+   "speed_p_bh": 0.2914
   },
   {
    "event_name": "Goodwood Festival of Speed",
@@ -556,7 +560,8 @@
    "percent_change": 6.3108,
    "speed_estimate": -0.0286,
    "speed_p": 0.0078,
-   "p_bh": 0.2394
+   "p_bh": 0.2394,
+   "speed_p_bh": 0.0136
   },
   {
    "event_name": "Goodwood Revival",
@@ -572,7 +577,8 @@
    "percent_change": 3.9738,
    "speed_estimate": -0.0216,
    "speed_p": 0.0046,
-   "p_bh": 0.2713
+   "p_bh": 0.2713,
+   "speed_p_bh": 0.0107
   },
   {
    "event_name": "Grand National",
@@ -588,7 +594,8 @@
    "percent_change": 4.1209,
    "speed_estimate": -0.0074,
    "speed_p": 0.248,
-   "p_bh": 0.2713
+   "p_bh": 0.2713,
+   "speed_p_bh": 0.2893
   },
   {
    "event_name": "British Grand Prix",
@@ -604,7 +611,8 @@
    "percent_change": -30.6608,
    "speed_estimate": null,
    "speed_p": null,
-   "p_bh": null
+   "p_bh": null,
+   "speed_p_bh": null
   },
   {
    "event_name": "Creamfields",
@@ -620,7 +628,8 @@
    "percent_change": 1.8896,
    "speed_estimate": null,
    "speed_p": null,
-   "p_bh": null
+   "p_bh": null,
+   "speed_p_bh": null
   },
   {
    "event_name": "Download Festival",
@@ -636,7 +645,8 @@
    "percent_change": 6.5607,
    "speed_estimate": null,
    "speed_p": null,
-   "p_bh": null
+   "p_bh": null,
+   "speed_p_bh": null
   },
   {
    "event_name": "Glastonbury Festival",
@@ -652,7 +662,8 @@
    "percent_change": -3.0948,
    "speed_estimate": null,
    "speed_p": null,
-   "p_bh": null
+   "p_bh": null,
+   "speed_p_bh": null
   },
   {
    "event_name": "Goodwood Festival of Speed",
@@ -668,7 +679,8 @@
    "percent_change": 7.4202,
    "speed_estimate": null,
    "speed_p": null,
-   "p_bh": null
+   "p_bh": null,
+   "speed_p_bh": null
   },
   {
    "event_name": "Goodwood Revival",
@@ -684,7 +696,8 @@
    "percent_change": 3.7098,
    "speed_estimate": null,
    "speed_p": null,
-   "p_bh": null
+   "p_bh": null,
+   "speed_p_bh": null
   },
   {
    "event_name": "Grand National",
@@ -700,7 +713,8 @@
    "percent_change": 7.27,
    "speed_estimate": null,
    "speed_p": null,
-   "p_bh": null
+   "p_bh": null,
+   "speed_p_bh": null
   },
   {
    "event_name": "British Grand Prix",
@@ -716,7 +730,8 @@
    "percent_change": -29.5654,
    "speed_estimate": null,
    "speed_p": null,
-   "p_bh": null
+   "p_bh": null,
+   "speed_p_bh": null
   },
   {
    "event_name": "Creamfields",
@@ -732,7 +747,8 @@
    "percent_change": 3.15,
    "speed_estimate": null,
    "speed_p": null,
-   "p_bh": null
+   "p_bh": null,
+   "speed_p_bh": null
   },
   {
    "event_name": "Download Festival",
@@ -748,7 +764,8 @@
    "percent_change": 3.1976,
    "speed_estimate": null,
    "speed_p": null,
-   "p_bh": null
+   "p_bh": null,
+   "speed_p_bh": null
   },
   {
    "event_name": "Glastonbury Festival",
@@ -764,7 +781,8 @@
    "percent_change": -7.4685,
    "speed_estimate": null,
    "speed_p": null,
-   "p_bh": null
+   "p_bh": null,
+   "speed_p_bh": null
   },
   {
    "event_name": "Goodwood Festival of Speed",
@@ -780,7 +798,8 @@
    "percent_change": 6.4555,
    "speed_estimate": null,
    "speed_p": null,
-   "p_bh": null
+   "p_bh": null,
+   "speed_p_bh": null
   },
   {
    "event_name": "Goodwood Revival",
@@ -796,7 +815,8 @@
    "percent_change": 3.444,
    "speed_estimate": null,
    "speed_p": null,
-   "p_bh": null
+   "p_bh": null,
+   "speed_p_bh": null
   },
   {
    "event_name": "Grand National",
@@ -812,7 +832,8 @@
    "percent_change": 3.1222,
    "speed_estimate": null,
    "speed_p": null,
-   "p_bh": null
+   "p_bh": null,
+   "speed_p_bh": null
   }
  ],
  "neighbouring_weeks": {

@@ -1,0 +1,327 @@
+{
+ "alarm_budget_per_site_week": 0.25,
+ "thresholds_from_2023": {
+  "static_threshold": 2.061569594022035,
+  "historical_average": 1.2730799507584634,
+  "seasonal_robust_z": 8.321730082201594,
+  "isolation_forest": 0.722889886147178,
+  "residual_recent_median": 8.47183219172835,
+  "residual_lightgbm": 5.931379839304782,
+  "cusum_lightgbm": 26.01693021743011
+ },
+ "detectors_test_2024_25": [
+  {
+   "detector": "residual_lightgbm",
+   "pr_auc": 0.0564,
+   "pr_auc_ci95": [
+    0.0205,
+    0.1407
+   ],
+   "base_rate": 0.0145,
+   "precision_lower_bound": 0.049,
+   "recall_site_days": 0.1634,
+   "f1": 0.0754,
+   "events_detected": 9,
+   "events": 14,
+   "events_expected_by_chance": 2.5562,
+   "p_events": 0.0004,
+   "median_delay_hours": 56.0,
+   "unlabelled_alarms_per_site_week": 0.3225,
+   "alarms_near_bank_holiday": 0.1843,
+   "days_near_bank_holiday": 0.0602
+  },
+  {
+   "detector": "residual_recent_median",
+   "pr_auc": 0.0495,
+   "pr_auc_ci95": [
+    0.0191,
+    0.1284
+   ],
+   "base_rate": 0.0145,
+   "precision_lower_bound": 0.0391,
+   "recall_site_days": 0.1307,
+   "f1": 0.0602,
+   "events_detected": 6,
+   "events": 14,
+   "events_expected_by_chance": 2.4024,
+   "p_events": 0.017,
+   "median_delay_hours": 83.0,
+   "unlabelled_alarms_per_site_week": 0.3271,
+   "alarms_near_bank_holiday": 0.3984,
+   "days_near_bank_holiday": 0.0602
+  },
+  {
+   "detector": "seasonal_robust_z",
+   "pr_auc": 0.0408,
+   "pr_auc_ci95": [
+    0.0212,
+    0.0679
+   ],
+   "base_rate": 0.014,
+   "precision_lower_bound": 0.0482,
+   "recall_site_days": 0.1699,
+   "f1": 0.0751,
+   "events_detected": 11,
+   "events": 14,
+   "events_expected_by_chance": 2.1884,
+   "p_events": 0.0002,
+   "median_delay_hours": 56.0,
+   "unlabelled_alarms_per_site_week": 0.3281,
+   "alarms_near_bank_holiday": 0.5009,
+   "days_near_bank_holiday": 0.0602
+  },
+  {
+   "detector": "cusum_lightgbm",
+   "pr_auc": 0.0408,
+   "pr_auc_ci95": [
+    0.0167,
+    0.0969
+   ],
+   "base_rate": 0.0145,
+   "precision_lower_bound": 0.0492,
+   "recall_site_days": 0.1046,
+   "f1": 0.0669,
+   "events_detected": 3,
+   "events": 14,
+   "events_expected_by_chance": 1.587,
+   "p_events": 0.1998,
+   "median_delay_hours": 14.0,
+   "unlabelled_alarms_per_site_week": 0.2055,
+   "alarms_near_bank_holiday": 0.4431,
+   "days_near_bank_holiday": 0.0602
+  },
+  {
+   "detector": "isolation_forest",
+   "pr_auc": 0.0385,
+   "pr_auc_ci95": [
+    0.018,
+    0.0739
+   ],
+   "base_rate": 0.0142,
+   "precision_lower_bound": 0.049,
+   "recall_site_days": 0.1438,
+   "f1": 0.0731,
+   "events_detected": 6,
+   "events": 14,
+   "events_expected_by_chance": 2.516,
+   "p_events": 0.0194,
+   "median_delay_hours": 34.5,
+   "unlabelled_alarms_per_site_week": 0.2776,
+   "alarms_near_bank_holiday": 0.2339,
+   "days_near_bank_holiday": 0.0602
+  },
+  {
+   "detector": "historical_average",
+   "pr_auc": 0.0314,
+   "pr_auc_ci95": [
+    0.0154,
+    0.0606
+   ],
+   "base_rate": 0.014,
+   "precision_lower_bound": 0.0432,
+   "recall_site_days": 0.1176,
+   "f1": 0.0632,
+   "events_detected": 7,
+   "events": 14,
+   "events_expected_by_chance": 1.8756,
+   "p_events": 0.0012,
+   "median_delay_hours": 81.0,
+   "unlabelled_alarms_per_site_week": 0.2552,
+   "alarms_near_bank_holiday": 0.6475,
+   "days_near_bank_holiday": 0.0602
+  },
+  {
+   "detector": "static_threshold",
+   "pr_auc": 0.0146,
+   "pr_auc_ci95": [
+    0.0085,
+    0.0227
+   ],
+   "base_rate": 0.014,
+   "precision_lower_bound": 0.0189,
+   "recall_site_days": 0.0588,
+   "f1": 0.0286,
+   "events_detected": 6,
+   "events": 14,
+   "events_expected_by_chance": 2.708,
+   "p_events": 0.002,
+   "median_delay_hours": 71.5,
+   "unlabelled_alarms_per_site_week": 0.2992,
+   "alarms_near_bank_holiday": 0.044,
+   "days_near_bank_holiday": 0.0602
+  }
+ ],
+ "events_best_detector": [
+  {
+   "event_id": "british-grand-prix-2024",
+   "detected": true,
+   "delay_hours": 9.0
+  },
+  {
+   "event_id": "british-grand-prix-2025",
+   "detected": true,
+   "delay_hours": 32.0
+  },
+  {
+   "event_id": "glastonbury-festival-2024",
+   "detected": false,
+   "delay_hours": null
+  },
+  {
+   "event_id": "glastonbury-festival-2025",
+   "detected": false,
+   "delay_hours": null
+  },
+  {
+   "event_id": "download-festival-2024",
+   "detected": true,
+   "delay_hours": 73.0
+  },
+  {
+   "event_id": "download-festival-2025",
+   "detected": false,
+   "delay_hours": null
+  },
+  {
+   "event_id": "creamfields-2024",
+   "detected": true,
+   "delay_hours": 98.0
+  },
+  {
+   "event_id": "creamfields-2025",
+   "detected": false,
+   "delay_hours": null
+  },
+  {
+   "event_id": "goodwood-festival-of-speed-2024",
+   "detected": true,
+   "delay_hours": 56.0
+  },
+  {
+   "event_id": "goodwood-festival-of-speed-2025",
+   "detected": true,
+   "delay_hours": 56.0
+  },
+  {
+   "event_id": "goodwood-revival-2024",
+   "detected": true,
+   "delay_hours": 56.0
+  },
+  {
+   "event_id": "goodwood-revival-2025",
+   "detected": true,
+   "delay_hours": 56.0
+  },
+  {
+   "event_id": "grand-national-2024",
+   "detected": false,
+   "delay_hours": null
+  },
+  {
+   "event_id": "grand-national-2025",
+   "detected": true,
+   "delay_hours": 72.0
+  }
+ ],
+ "records": {
+  "count": 432,
+  "with_candidate_explanation": 0.7593,
+  "by_explanation_confidence": {
+   "medium": 167,
+   "low": 161,
+   "none": 104
+  }
+ },
+ "synthetic_injection": [
+  {
+   "factor": 0.5,
+   "detector": "historical_average",
+   "detected_share": 0.32
+  },
+  {
+   "factor": 0.5,
+   "detector": "seasonal_robust_z",
+   "detected_share": 0.29333333333333333
+  },
+  {
+   "factor": 0.5,
+   "detector": "residual_lightgbm",
+   "detected_share": 0.7466666666666667
+  },
+  {
+   "factor": 0.7,
+   "detector": "historical_average",
+   "detected_share": 0.03333333333333333
+  },
+  {
+   "factor": 0.7,
+   "detector": "seasonal_robust_z",
+   "detected_share": 0.08
+  },
+  {
+   "factor": 0.7,
+   "detector": "residual_lightgbm",
+   "detected_share": 0.10666666666666667
+  },
+  {
+   "factor": 0.85,
+   "detector": "historical_average",
+   "detected_share": 0.06666666666666667
+  },
+  {
+   "factor": 0.85,
+   "detector": "seasonal_robust_z",
+   "detected_share": 0.09333333333333334
+  },
+  {
+   "factor": 0.85,
+   "detector": "residual_lightgbm",
+   "detected_share": 0.03333333333333333
+  },
+  {
+   "factor": 1.15,
+   "detector": "historical_average",
+   "detected_share": 0.02666666666666667
+  },
+  {
+   "factor": 1.15,
+   "detector": "seasonal_robust_z",
+   "detected_share": 0.04666666666666667
+  },
+  {
+   "factor": 1.15,
+   "detector": "residual_lightgbm",
+   "detected_share": 0.02666666666666667
+  },
+  {
+   "factor": 1.3,
+   "detector": "historical_average",
+   "detected_share": 0.10666666666666667
+  },
+  {
+   "factor": 1.3,
+   "detector": "seasonal_robust_z",
+   "detected_share": 0.07333333333333333
+  },
+  {
+   "factor": 1.3,
+   "detector": "residual_lightgbm",
+   "detected_share": 0.07333333333333333
+  },
+  {
+   "factor": 1.5,
+   "detector": "historical_average",
+   "detected_share": 0.5266666666666666
+  },
+  {
+   "factor": 1.5,
+   "detector": "seasonal_robust_z",
+   "detected_share": 0.41333333333333333
+  },
+  {
+   "factor": 1.5,
+   "detector": "residual_lightgbm",
+   "detected_share": 0.14666666666666667
+  }
+ ]
+}

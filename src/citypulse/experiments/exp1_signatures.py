@@ -11,16 +11,24 @@ from citypulse.experiments.common import DEV, TEST, forecast, panel, records, si
 def forecasting() -> dict:
     y = panel()
     naive = (y - y.shift(sig.WEEK)).loc[: DEV[0]].abs().mean()
+    f = {m: forecast(m) for m in sig.FORECASTERS}
+    a = y.loc[f["lightgbm"].index]
+    scale = {m: sig.conformal_scale(a, f[m]) for m in f}
+    # Score every model on the same hours.
+    a = a.where(np.logical_and.reduce([f[m].notna() & scale[m].notna() for m in f]))
     out: dict = {}
-    for model in sig.FORECASTERS:
-        f = forecast(model)
-        a = y.loc[f.index]
-        scale = sig.conformal_scale(a, f)
-        for split, (lo, hi) in {"dev_2023": DEV, "test_2024_25": TEST}.items():
-            m = sig.forecast_metrics(a.loc[lo:hi], f.loc[lo:hi], scale.loc[lo:hi], naive)
-            out.setdefault(split, []).append({"model": model} | m.mean().round(4).to_dict())
-        if model == "lightgbm":
-            out["test_by_site_lightgbm"] = records(m.reset_index(names="site"))
+    for split, (lo, hi) in {"dev_2023": DEV, "test_2024_25": TEST}.items():
+        out[split] = []
+        for m, predicted in f.items():
+            per_site = sig.forecast_metrics(*(d.loc[lo:hi] for d in (a, predicted, scale[m])), naive)
+            out[split].append({"model": m} | per_site.mean().round(4).to_dict())
+    out["test_by_site_lightgbm"] = records(per_site.reset_index(names="site"))
+    month = a.loc[TEST[0] : TEST[1]].index.to_period("M")
+    mae = {m: (a - f[m]).loc[TEST[0] : TEST[1]].abs().groupby(month).mean().stack().dropna() for m in f}
+    out["lightgbm_beats"] = {
+        m: round(float((mae["lightgbm"] < mae[m]).mean()), 4) for m in f if m != "lightgbm"
+    }
+    out["sensor_months"] = len(mae["lightgbm"])
     return out
 
 

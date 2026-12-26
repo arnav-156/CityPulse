@@ -36,3 +36,14 @@ def test_webtris_table():
 def test_iitd_table():
     r = validation.check_iitd(_load("iitd"))
     assert r["days"] == 40 and r["outside_0_1"] == 0 and r["duplicates"] == 0
+
+
+def test_events_by_chance_at_the_extremes():
+    from citypulse.experiments.exp2_anomaly import events_by_chance
+
+    d = _load("webtris")
+    days = pd.date_range("2024-01-01", "2025-12-31", freq="D")
+    calm = pd.DataFrame(0.0, index=days, columns=d.site.unique())
+    assert events_by_chance(calm, 1.0) == (0.0, 1.0)  # nothing flagged: no evidence of anything
+    mean, p = events_by_chance(calm, 0.0)  # every day flagged: every event is found by chance
+    assert mean > 10 and p == 1.0

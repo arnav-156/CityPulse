@@ -64,6 +64,34 @@ def event_hits(day: pd.DataFrame, threshold: float, hourly: pd.DataFrame) -> pd.
     return pd.DataFrame(rows, columns=["event_id", "detected", "delay_hours"])
 
 
+def events_by_chance(day: pd.DataFrame, threshold: float) -> tuple[float, float]:
+    """How many events would be flagged if their dates meant nothing?
+
+    Moves every event 3 to 20 weeks earlier or later, away from the venue's real events. Returns the
+    mean count and the share of 5,000 random redraws that flag at least as many as the real dates.
+    """
+    s, busy = sites(), labels()
+    rng = np.random.default_rng(0)
+    real, null = 0, []
+    for e in ev.registry().itertuples():
+        near = s.loc[s.venue == e.venue, "site"]
+        if e.event_start < pd.Timestamp(TEST[0]) or len(near) == 0:
+            continue
+        end = e.event_end + pd.Timedelta(days=1)
+        if day.loc[e.event_start : end, near].notna().sum().sum() == 0:
+            continue
+        real += int((day.loc[e.event_start : end, near] >= threshold).any().any())
+        hits = []
+        for k in (*range(-20, -2), *range(3, 21)):
+            a, b = e.event_start + pd.Timedelta(weeks=k), end + pd.Timedelta(weeks=k)
+            d = day.loc[a:b, near]
+            if a >= pd.Timestamp(TEST[0]) and d.notna().any().any() and not busy.loc[a:b, near].any().any():
+                hits.append(bool((d >= threshold).any().any()))
+        null.append(rng.choice(hits, 5000))
+    total = np.sum(null, axis=0)
+    return float(total.mean()), float((1 + (total >= real).sum()) / 5001)
+
+
 def pr_auc_interval(day: pd.DataFrame, y: pd.DataFrame, n: int = 300) -> list[float]:
     """95% bootstrap interval, resampling whole weeks so correlated days stay together."""
     rng = np.random.default_rng(0)
@@ -97,6 +125,7 @@ def evaluate(hourly: dict[str, pd.DataFrame]) -> tuple[pd.DataFrame, dict[str, f
         unlabelled = alarm & ~y
         weeks = ok.sum().sum() / 7
         hits = event_hits(day, thr, h)
+        by_chance, p_events = events_by_chance(day, thr)
         prec, rec = tp / max(1, alarm.sum().sum()), tp / (y & ok).sum().sum()
         rows.append({
             "detector": name,
@@ -108,6 +137,8 @@ def evaluate(hourly: dict[str, pd.DataFrame]) -> tuple[pd.DataFrame, dict[str, f
             "f1": 2 * prec * rec / (prec + rec) if prec + rec else 0.0,
             "events_detected": int(hits.detected.sum()),
             "events": len(hits),
+            "events_expected_by_chance": by_chance,
+            "p_events": p_events,
             "median_delay_hours": hits.delay_hours[hits.detected].median(),
             "unlabelled_alarms_per_site_week": float(unlabelled.sum().sum() / weeks),
             "alarms_near_bank_holiday": float(alarm[alarm.index.isin(special)].sum().sum() / max(1, alarm.sum().sum())),
@@ -212,6 +243,7 @@ def main() -> None:
     hourly = scores(v, s)
     table, thresholds = evaluate(hourly)
     found = anomaly_records(hourly[BEST], thresholds[BEST])
+    found = found[found.start >= TEST[0]]  # 2023 set the threshold, so it is not published
     store.save(found, "anomalies")
     known = found.explanation_confidence != "none"
     hits = event_hits(an.daily_score(hourly[BEST]), thresholds[BEST], hourly[BEST])
