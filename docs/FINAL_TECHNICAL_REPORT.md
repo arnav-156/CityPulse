@@ -56,7 +56,8 @@ There is no sign-in and it has not been deployed.
 41 tests pass: parsers, forecasts, detectors, impact estimators on data with a planted effect, the real tables,
 and the API. Among them: changing future values leaves forecasts unchanged, a planted effect is recovered and
 no effect is found where none was planted, and an undefined estimate gets no p-value. CI runs lint, tests and the dashboard build;
-tests that need downloaded data skip there. **CI has not run yet**, because nothing has been pushed.
+tests that need downloaded data skip there. The first CI run, on
+commit `acc327b`, passed.
 
 ## Audit
 
