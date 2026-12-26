@@ -192,8 +192,8 @@ def anomaly_records(score: pd.DataFrame, threshold: float) -> pd.DataFrame:
         if w.snowfall_sum >= 1:
             why.append((f"snow ({w.snowfall_sum:.1f} cm that day)", "medium"))
         if w.wind_gusts_10m_max >= 90 or w.precipitation_sum >= 25:
-            why.append((f"severe weather (gusts {w.wind_gusts_10m_max:.0f} km/h, "
-                        f"rain {w.precipitation_sum:.0f} mm)", "low"))  # fmt: skip
+            why.append(((f"severe weather (gusts {w.wind_gusts_10m_max:.0f} km/h, "
+                        f"rain {w.precipitation_sum:.0f} mm)"), "low"))  # fmt: skip
         if drop < 0.7:
             why.append((f"congestion or incident: speed fell to {drop:.0%} of normal", "low"))
         rows.append({

@@ -11,7 +11,7 @@ def sensors():
     rng = np.random.default_rng(3)
     t = pd.date_range("2022-01-01", "2024-12-31")
     shared = np.cumsum(rng.normal(0, 0.01, len(t))) + 0.2 * np.sin(2 * np.pi * t.dayofweek / 7)
-    y = pd.DataFrame(8 + shared[:, None] + rng.normal(0, 0.03, (len(t), 8)), t, range(8))
+    y = pd.DataFrame(8 + np.asarray(shared)[:, None] + rng.normal(0, 0.03, (len(t), 8)), t, range(8))
     venue = pd.Series(["v"] * 4 + ["w"] * 4, range(8))
     busy = pd.DataFrame(False, t, range(8))
     spans = [(pd.Timestamp(f"{yr}-07-0{d}"),) for yr, d in ((2022, 1), (2023, 7), (2024, 5))]
@@ -34,8 +34,9 @@ def test_event_study_recovers_planted_effect(sensors):
 def test_event_study_is_quiet_without_an_event(sensors):
     es, _ = sensors
     days = pd.date_range("2022-02-04", "2024-12-06", freq="21D")
-    p = [es.effect("w", d, d + pd.Timedelta(days=2)).p_value for d in days]
-    assert np.mean(np.array(p) < 0.05) < 0.15
+    r = [es.effect("w", d, d + pd.Timedelta(days=2)) for d in days]
+    p = [x.p_value for x in r if x]  # None where the controls had their own event
+    assert len(p) > 40 and np.mean(np.array(p) < 0.05) < 0.15
 
 
 def test_moving_festival_is_separated_from_its_usual_month():
@@ -73,3 +74,10 @@ def test_synthetic_control_recovers_gap():
 def test_benjamini_hochberg():
     p = im.benjamini_hochberg(pd.Series([0.01, 0.04, 0.03, 0.5]))
     assert p.round(4).tolist() == [0.04, 0.0533, 0.0533, 0.5]
+
+
+def test_undefined_estimate_has_no_p_value():
+    e = pd.Series(np.zeros(100))
+    lat, lon = pd.Series(np.linspace(8, 20, 100)), pd.Series(np.linspace(72, 80, 100))
+    r = im.epicentre_effect(e, lat, lon, (34.0, 90.0))
+    assert np.isnan(r["estimate"]) and np.isnan(r["p_value"])

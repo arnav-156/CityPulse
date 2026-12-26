@@ -27,7 +27,7 @@ REPORT = re.compile(
     r"|VC[-_]wise[-_]etc[-_]data[-_].*|vcwisemonthly.*|reupload.*"
     r"|[A-Z][a-z]+-2\d+-Annual-Pass-Data.*|Annual-Pass-Data.*"
     r"|MLFF.*|VC_Wise_Monthly_Data.*)\.(?:pdf|xlsx|zip)$",
-    re.I,
+    re.IGNORECASE,
 )
 
 
@@ -45,9 +45,9 @@ def download() -> list[str]:
 
 CLASSES = ["car", "lcv", "bus_truck", "axle3", "axle4_6", "oversize"]
 VALUES = [f"{c}_{x}" for c in [*CLASSES, "total"] for x in ("cnt", "amt")]
-MONTH_CELL = re.compile(r"month([_ ]?-?[_ ]?year)?|[A-Za-z]{3,9}-\d\d(\d\d)?", re.I)
+MONTH_CELL = re.compile(r"month([_ ]?-?[_ ]?year)?|[A-Za-z]{3,9}-\d\d(\d\d)?", re.IGNORECASE)
 HEADER_WORD = re.compile(r"[A-Z0-9_-]+")
-MONTHS = "jan feb mar apr may jun jul aug sep oct nov dec".split()
+MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
 
 
 def column(header: str) -> str | None:
@@ -189,7 +189,7 @@ def parse_report(job: tuple[str, bytes]) -> tuple[str, list[dict]]:
 
 def reports() -> Iterator[tuple[str, bytes]]:
     """Every monthly vehicle-class report, looking inside the yearly zip archives."""
-    skip = re.compile(r"annual.?pass|MLFF|VC_Wise_Monthly_Data", re.I)
+    skip = re.compile(r"annual.?pass|MLFF|VC_Wise_Monthly_Data", re.IGNORECASE)
     for path in sorted((RAW / SOURCE).iterdir()):
         if path.suffix == ".zip":
             with zipfile.ZipFile(path) as z:

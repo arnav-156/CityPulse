@@ -1,0 +1,798 @@
+{
+ "national": [
+  {
+   "festival": "Diwali",
+   "vehicle": "car",
+   "plazas": 668,
+   "estimate": 0.041611177479105026,
+   "p_value": 0.26666666666666666,
+   "n_placebo": 119,
+   "null_sd": 0.033092346661672614,
+   "months": 59
+  },
+  {
+   "festival": "Dussehra",
+   "vehicle": "car",
+   "plazas": 668,
+   "estimate": -0.12909350678883363,
+   "p_value": 0.05,
+   "n_placebo": 119,
+   "null_sd": 0.07159025749093902,
+   "months": 59
+  },
+  {
+   "festival": "Eid al-Fitr",
+   "vehicle": "car",
+   "plazas": 668,
+   "estimate": -0.008873970783423526,
+   "p_value": 0.5666666666666667,
+   "n_placebo": 119,
+   "null_sd": 0.016310489696020492,
+   "months": 59
+  },
+  {
+   "festival": "Ganesh Chaturthi",
+   "vehicle": "car",
+   "plazas": 668,
+   "estimate": 0.03227523543859554,
+   "p_value": 0.18333333333333332,
+   "n_placebo": 119,
+   "null_sd": 0.025002064556852957,
+   "months": 59
+  },
+  {
+   "festival": "Holi",
+   "vehicle": "car",
+   "plazas": 668,
+   "estimate": -0.07647158672374672,
+   "p_value": 0.5,
+   "n_placebo": 119,
+   "null_sd": 0.15239513941831812,
+   "months": 59
+  },
+  {
+   "festival": "Raksha Bandhan",
+   "vehicle": "car",
+   "plazas": 668,
+   "estimate": 0.08587523069097532,
+   "p_value": 0.05,
+   "n_placebo": 119,
+   "null_sd": 0.04826797755748422,
+   "months": 59
+  },
+  {
+   "festival": "Diwali",
+   "vehicle": "lcv",
+   "plazas": 664,
+   "estimate": -0.06925288277448148,
+   "p_value": 0.06666666666666667,
+   "n_placebo": 119,
+   "null_sd": 0.035856207717590516,
+   "months": 59
+  },
+  {
+   "festival": "Dussehra",
+   "vehicle": "lcv",
+   "plazas": 664,
+   "estimate": 0.09197135629041173,
+   "p_value": 0.1,
+   "n_placebo": 119,
+   "null_sd": 0.054319986002650124,
+   "months": 59
+  },
+  {
+   "festival": "Eid al-Fitr",
+   "vehicle": "lcv",
+   "plazas": 664,
+   "estimate": -0.006184784339573866,
+   "p_value": 0.5333333333333333,
+   "n_placebo": 119,
+   "null_sd": 0.010153921968446895,
+   "months": 59
+  },
+  {
+   "festival": "Ganesh Chaturthi",
+   "vehicle": "lcv",
+   "plazas": 664,
+   "estimate": -0.0027404310283255383,
+   "p_value": 0.7333333333333333,
+   "n_placebo": 119,
+   "null_sd": 0.00806115332624529,
+   "months": 59
+  },
+  {
+   "festival": "Holi",
+   "vehicle": "lcv",
+   "plazas": 664,
+   "estimate": 0.04054999916007128,
+   "p_value": 0.8,
+   "n_placebo": 119,
+   "null_sd": 0.0802887413932443,
+   "months": 59
+  },
+  {
+   "festival": "Raksha Bandhan",
+   "vehicle": "lcv",
+   "plazas": 664,
+   "estimate": -0.020035612089249387,
+   "p_value": 0.3,
+   "n_placebo": 119,
+   "null_sd": 0.01555696755807461,
+   "months": 59
+  },
+  {
+   "festival": "Diwali",
+   "vehicle": "bus_truck",
+   "plazas": 665,
+   "estimate": -0.05199663616757174,
+   "p_value": 0.06666666666666667,
+   "n_placebo": 119,
+   "null_sd": 0.027966766028375376,
+   "months": 59
+  },
+  {
+   "festival": "Dussehra",
+   "vehicle": "bus_truck",
+   "plazas": 665,
+   "estimate": 0.08390843671217454,
+   "p_value": 0.05,
+   "n_placebo": 119,
+   "null_sd": 0.045128537602963543,
+   "months": 59
+  },
+  {
+   "festival": "Eid al-Fitr",
+   "vehicle": "bus_truck",
+   "plazas": 665,
+   "estimate": -0.0033087512098455784,
+   "p_value": 0.7166666666666667,
+   "n_placebo": 119,
+   "null_sd": 0.008406867841085682,
+   "months": 59
+  },
+  {
+   "festival": "Ganesh Chaturthi",
+   "vehicle": "bus_truck",
+   "plazas": 665,
+   "estimate": 0.0030610979729044038,
+   "p_value": 0.36666666666666664,
+   "n_placebo": 119,
+   "null_sd": 0.002993029387468773,
+   "months": 59
+  },
+  {
+   "festival": "Holi",
+   "vehicle": "bus_truck",
+   "plazas": 665,
+   "estimate": 0.04788778780846929,
+   "p_value": 0.8,
+   "n_placebo": 119,
+   "null_sd": 0.06559310064307448,
+   "months": 59
+  },
+  {
+   "festival": "Raksha Bandhan",
+   "vehicle": "bus_truck",
+   "plazas": 665,
+   "estimate": -0.0015004546093879158,
+   "p_value": 0.75,
+   "n_placebo": 119,
+   "null_sd": 0.0058385333443890745,
+   "months": 59
+  },
+  {
+   "festival": "Diwali",
+   "vehicle": "axle3",
+   "plazas": 663,
+   "estimate": -0.10010049014309184,
+   "p_value": 0.06666666666666667,
+   "n_placebo": 119,
+   "null_sd": 0.05129282433223835,
+   "months": 59
+  },
+  {
+   "festival": "Dussehra",
+   "vehicle": "axle3",
+   "plazas": 663,
+   "estimate": 0.13347063207264373,
+   "p_value": 0.1,
+   "n_placebo": 119,
+   "null_sd": 0.07721046884294804,
+   "months": 59
+  },
+  {
+   "festival": "Eid al-Fitr",
+   "vehicle": "axle3",
+   "plazas": 663,
+   "estimate": -0.01142513721951831,
+   "p_value": 0.36666666666666664,
+   "n_placebo": 119,
+   "null_sd": 0.013281017547607969,
+   "months": 59
+  },
+  {
+   "festival": "Ganesh Chaturthi",
+   "vehicle": "axle3",
+   "plazas": 663,
+   "estimate": -0.010167846221301685,
+   "p_value": 0.5666666666666667,
+   "n_placebo": 119,
+   "null_sd": 0.013134039831558843,
+   "months": 59
+  },
+  {
+   "festival": "Holi",
+   "vehicle": "axle3",
+   "plazas": 663,
+   "estimate": 0.09521261487922483,
+   "p_value": 0.2,
+   "n_placebo": 119,
+   "null_sd": 0.06547884812343198,
+   "months": 59
+  },
+  {
+   "festival": "Raksha Bandhan",
+   "vehicle": "axle3",
+   "plazas": 663,
+   "estimate": -0.04718477457558492,
+   "p_value": 0.05,
+   "n_placebo": 119,
+   "null_sd": 0.025205959859080123,
+   "months": 59
+  },
+  {
+   "festival": "Diwali",
+   "vehicle": "axle4_6",
+   "plazas": 664,
+   "estimate": -0.10311313398355679,
+   "p_value": 0.06666666666666667,
+   "n_placebo": 119,
+   "null_sd": 0.05246821263526175,
+   "months": 59
+  },
+  {
+   "festival": "Dussehra",
+   "vehicle": "axle4_6",
+   "plazas": 664,
+   "estimate": 0.11783497749111041,
+   "p_value": 0.1,
+   "n_placebo": 119,
+   "null_sd": 0.06973162489630182,
+   "months": 59
+  },
+  {
+   "festival": "Eid al-Fitr",
+   "vehicle": "axle4_6",
+   "plazas": 664,
+   "estimate": -0.009251654258372152,
+   "p_value": 0.55,
+   "n_placebo": 119,
+   "null_sd": 0.01290222037976758,
+   "months": 59
+  },
+  {
+   "festival": "Ganesh Chaturthi",
+   "vehicle": "axle4_6",
+   "plazas": 664,
+   "estimate": -0.01896074414898894,
+   "p_value": 0.45,
+   "n_placebo": 119,
+   "null_sd": 0.02004397967515194,
+   "months": 59
+  },
+  {
+   "festival": "Holi",
+   "vehicle": "axle4_6",
+   "plazas": 664,
+   "estimate": 0.11540849923716812,
+   "p_value": 0.25,
+   "n_placebo": 119,
+   "null_sd": 0.0805104311777996,
+   "months": 59
+  },
+  {
+   "festival": "Raksha Bandhan",
+   "vehicle": "axle4_6",
+   "plazas": 664,
+   "estimate": -0.07350953240686735,
+   "p_value": 0.05,
+   "n_placebo": 119,
+   "null_sd": 0.038491720094220944,
+   "months": 59
+  },
+  {
+   "festival": "Diwali",
+   "vehicle": "oversize",
+   "plazas": 545,
+   "estimate": -0.12711664304862916,
+   "p_value": 0.03333333333333333,
+   "n_placebo": 119,
+   "null_sd": 0.06702326892575759,
+   "months": 59
+  },
+  {
+   "festival": "Dussehra",
+   "vehicle": "oversize",
+   "plazas": 545,
+   "estimate": 0.06850385855954452,
+   "p_value": 0.55,
+   "n_placebo": 119,
+   "null_sd": 0.10965737689319326,
+   "months": 59
+  },
+  {
+   "festival": "Eid al-Fitr",
+   "vehicle": "oversize",
+   "plazas": 545,
+   "estimate": -0.0801881240909632,
+   "p_value": 0.26666666666666666,
+   "n_placebo": 119,
+   "null_sd": 0.07896428320573225,
+   "months": 59
+  },
+  {
+   "festival": "Ganesh Chaturthi",
+   "vehicle": "oversize",
+   "plazas": 545,
+   "estimate": 0.026545362122443322,
+   "p_value": 0.4666666666666667,
+   "n_placebo": 119,
+   "null_sd": 0.02662986745160682,
+   "months": 59
+  },
+  {
+   "festival": "Holi",
+   "vehicle": "oversize",
+   "plazas": 545,
+   "estimate": -0.07033806644099225,
+   "p_value": 0.85,
+   "n_placebo": 119,
+   "null_sd": 0.2109134148224193,
+   "months": 59
+  },
+  {
+   "festival": "Raksha Bandhan",
+   "vehicle": "oversize",
+   "plazas": 545,
+   "estimate": 0.06424383920332502,
+   "p_value": 0.25,
+   "n_placebo": 119,
+   "null_sd": 0.051623647076499184,
+   "months": 59
+  }
+ ],
+ "windows": [
+  {
+   "festival": "Diwali",
+   "days_before": 0,
+   "days_after": 0,
+   "pass_break": false,
+   "estimate": 0.022818896132917377,
+   "p_value": 0.5,
+   "n_placebo": 119,
+   "null_sd": 0.030120117319412044,
+   "months": 59
+  },
+  {
+   "festival": "Diwali",
+   "days_before": 0,
+   "days_after": 0,
+   "pass_break": true,
+   "estimate": 0.022916421312055048,
+   "p_value": 0.5,
+   "n_placebo": 119,
+   "null_sd": 0.03033287920797054,
+   "months": 59
+  },
+  {
+   "festival": "Diwali",
+   "days_before": 3,
+   "days_after": 3,
+   "pass_break": false,
+   "estimate": 0.04020166600897042,
+   "p_value": 0.3,
+   "n_placebo": 119,
+   "null_sd": 0.03281897251858741,
+   "months": 59
+  },
+  {
+   "festival": "Diwali",
+   "days_before": 3,
+   "days_after": 3,
+   "pass_break": true,
+   "estimate": 0.040335332902052615,
+   "p_value": 0.3,
+   "n_placebo": 119,
+   "null_sd": 0.03305143030402226,
+   "months": 59
+  },
+  {
+   "festival": "Diwali",
+   "days_before": 7,
+   "days_after": 7,
+   "pass_break": false,
+   "estimate": 0.04147555242721738,
+   "p_value": 0.26666666666666666,
+   "n_placebo": 119,
+   "null_sd": 0.03285950018403184,
+   "months": 59
+  },
+  {
+   "festival": "Diwali",
+   "days_before": 7,
+   "days_after": 7,
+   "pass_break": true,
+   "estimate": 0.041611177479105026,
+   "p_value": 0.26666666666666666,
+   "n_placebo": 119,
+   "null_sd": 0.033092346661672614,
+   "months": 59
+  },
+  {
+   "festival": "Diwali",
+   "days_before": 10,
+   "days_after": 10,
+   "pass_break": false,
+   "estimate": 0.04177527020217826,
+   "p_value": 0.35,
+   "n_placebo": 119,
+   "null_sd": 0.037919755924974624,
+   "months": 59
+  },
+  {
+   "festival": "Diwali",
+   "days_before": 10,
+   "days_after": 10,
+   "pass_break": true,
+   "estimate": 0.04182095466451379,
+   "p_value": 0.35833333333333334,
+   "n_placebo": 119,
+   "null_sd": 0.038188122651206184,
+   "months": 59
+  },
+  {
+   "festival": "Diwali",
+   "days_before": 0,
+   "days_after": 10,
+   "pass_break": false,
+   "estimate": 0.04782043895032684,
+   "p_value": 0.25,
+   "n_placebo": 119,
+   "null_sd": 0.03514597966745624,
+   "months": 59
+  },
+  {
+   "festival": "Diwali",
+   "days_before": 0,
+   "days_after": 10,
+   "pass_break": true,
+   "estimate": 0.04787206514759937,
+   "p_value": 0.25,
+   "n_placebo": 119,
+   "null_sd": 0.03539568033124859,
+   "months": 59
+  },
+  {
+   "festival": "Eid al-Fitr",
+   "days_before": 0,
+   "days_after": 0,
+   "pass_break": false,
+   "estimate": -0.005187751129479883,
+   "p_value": 0.7,
+   "n_placebo": 119,
+   "null_sd": 0.014127408865804023,
+   "months": 59
+  },
+  {
+   "festival": "Eid al-Fitr",
+   "days_before": 0,
+   "days_after": 0,
+   "pass_break": true,
+   "estimate": -0.00564331067536701,
+   "p_value": 0.6666666666666666,
+   "n_placebo": 119,
+   "null_sd": 0.014095178886050408,
+   "months": 59
+  },
+  {
+   "festival": "Eid al-Fitr",
+   "days_before": 3,
+   "days_after": 3,
+   "pass_break": false,
+   "estimate": -0.005770663913530625,
+   "p_value": 0.65,
+   "n_placebo": 119,
+   "null_sd": 0.016778728418044703,
+   "months": 59
+  },
+  {
+   "festival": "Eid al-Fitr",
+   "days_before": 3,
+   "days_after": 3,
+   "pass_break": true,
+   "estimate": -0.006318543832180202,
+   "p_value": 0.6333333333333333,
+   "n_placebo": 119,
+   "null_sd": 0.016736819110253487,
+   "months": 59
+  },
+  {
+   "festival": "Eid al-Fitr",
+   "days_before": 7,
+   "days_after": 7,
+   "pass_break": false,
+   "estimate": -0.008285040492185976,
+   "p_value": 0.6,
+   "n_placebo": 119,
+   "null_sd": 0.01631779028463537,
+   "months": 59
+  },
+  {
+   "festival": "Eid al-Fitr",
+   "days_before": 7,
+   "days_after": 7,
+   "pass_break": true,
+   "estimate": -0.008873970783423526,
+   "p_value": 0.5666666666666667,
+   "n_placebo": 119,
+   "null_sd": 0.016310489696020492,
+   "months": 59
+  },
+  {
+   "festival": "Eid al-Fitr",
+   "days_before": 10,
+   "days_after": 10,
+   "pass_break": false,
+   "estimate": -0.005806195938933996,
+   "p_value": 0.7416666666666667,
+   "n_placebo": 119,
+   "null_sd": 0.01658896097412707,
+   "months": 59
+  },
+  {
+   "festival": "Eid al-Fitr",
+   "days_before": 10,
+   "days_after": 10,
+   "pass_break": true,
+   "estimate": -0.006451616847124953,
+   "p_value": 0.725,
+   "n_placebo": 119,
+   "null_sd": 0.01660053752123307,
+   "months": 59
+  },
+  {
+   "festival": "Eid al-Fitr",
+   "days_before": 0,
+   "days_after": 10,
+   "pass_break": false,
+   "estimate": 0.0027829071825321997,
+   "p_value": 0.875,
+   "n_placebo": 119,
+   "null_sd": 0.01695036791358582,
+   "months": 59
+  },
+  {
+   "festival": "Eid al-Fitr",
+   "days_before": 0,
+   "days_after": 10,
+   "pass_break": true,
+   "estimate": 0.002270302551534935,
+   "p_value": 0.925,
+   "n_placebo": 119,
+   "null_sd": 0.016893465917654817,
+   "months": 59
+  }
+ ],
+ "regions": [
+  {
+   "region": "bangalore",
+   "plazas": 41,
+   "estimate": 0.0566,
+   "p_value": 0.1333,
+   "n_placebo": 119,
+   "null_sd": 0.0357,
+   "months": 59,
+   "p_bh": 0.6364
+  },
+  {
+   "region": "bhopal",
+   "plazas": 56,
+   "estimate": 0.0475,
+   "p_value": 0.3333,
+   "n_placebo": 119,
+   "null_sd": 0.0401,
+   "months": 59,
+   "p_bh": 0.6364
+  },
+  {
+   "region": "bhubaneswar",
+   "plazas": 19,
+   "estimate": -0.0251,
+   "p_value": 0.3,
+   "n_placebo": 119,
+   "null_sd": 0.0241,
+   "months": 59,
+   "p_bh": 0.6364
+  },
+  {
+   "region": "chandigarh",
+   "plazas": 52,
+   "estimate": -0.0059,
+   "p_value": 0.8,
+   "n_placebo": 119,
+   "null_sd": 0.0259,
+   "months": 59,
+   "p_bh": 0.84
+  },
+  {
+   "region": "chennai",
+   "plazas": 20,
+   "estimate": 0.0183,
+   "p_value": 0.7333,
+   "n_placebo": 119,
+   "null_sd": 0.0315,
+   "months": 59,
+   "p_bh": 0.84
+  },
+  {
+   "region": "dehradun",
+   "plazas": 11,
+   "estimate": 0.0331,
+   "p_value": 0.3667,
+   "n_placebo": 119,
+   "null_sd": 0.0289,
+   "months": 59,
+   "p_bh": 0.6417
+  },
+  {
+   "region": "delhi",
+   "plazas": 16,
+   "estimate": 0.0331,
+   "p_value": 0.6,
+   "n_placebo": 119,
+   "null_sd": 0.032,
+   "months": 59,
+   "p_bh": 0.84
+  },
+  {
+   "region": "gandhinagar",
+   "plazas": 41,
+   "estimate": 0.1665,
+   "p_value": 0.2,
+   "n_placebo": 119,
+   "null_sd": 0.0946,
+   "months": 59,
+   "p_bh": 0.6364
+  },
+  {
+   "region": "guwahati",
+   "plazas": 12,
+   "estimate": 0.0007,
+   "p_value": 0.9667,
+   "n_placebo": 119,
+   "null_sd": 0.0165,
+   "months": 59,
+   "p_bh": 0.9667
+  },
+  {
+   "region": "hyderabad",
+   "plazas": 29,
+   "estimate": 0.0206,
+   "p_value": 0.5667,
+   "n_placebo": 119,
+   "null_sd": 0.0286,
+   "months": 59,
+   "p_bh": 0.84
+  },
+  {
+   "region": "jaipur",
+   "plazas": 84,
+   "estimate": 0.0855,
+   "p_value": 0.2333,
+   "n_placebo": 119,
+   "null_sd": 0.0571,
+   "months": 59,
+   "p_bh": 0.6364
+  },
+  {
+   "region": "kolkata",
+   "plazas": 28,
+   "estimate": -0.0029,
+   "p_value": 0.8,
+   "n_placebo": 119,
+   "null_sd": 0.0104,
+   "months": 59,
+   "p_bh": 0.84
+  },
+  {
+   "region": "lucknow - west",
+   "plazas": 35,
+   "estimate": 0.0433,
+   "p_value": 0.2,
+   "n_placebo": 119,
+   "null_sd": 0.0338,
+   "months": 59,
+   "p_bh": 0.6364
+  },
+  {
+   "region": "madurai",
+   "plazas": 24,
+   "estimate": 0.043,
+   "p_value": 0.3,
+   "n_placebo": 119,
+   "null_sd": 0.0345,
+   "months": 59,
+   "p_bh": 0.6364
+  },
+  {
+   "region": "mumbai",
+   "plazas": 25,
+   "estimate": 0.1494,
+   "p_value": 0.0667,
+   "n_placebo": 119,
+   "null_sd": 0.0787,
+   "months": 59,
+   "p_bh": 0.6364
+  },
+  {
+   "region": "nagpur",
+   "plazas": 28,
+   "estimate": 0.1048,
+   "p_value": 0.1333,
+   "n_placebo": 119,
+   "null_sd": 0.0575,
+   "months": 59,
+   "p_bh": 0.6364
+  },
+  {
+   "region": "patna",
+   "plazas": 25,
+   "estimate": 0.045,
+   "p_value": 0.3333,
+   "n_placebo": 119,
+   "null_sd": 0.039,
+   "months": 59,
+   "p_bh": 0.6364
+  },
+  {
+   "region": "raipur",
+   "plazas": 15,
+   "estimate": -0.0095,
+   "p_value": 0.8,
+   "n_placebo": 119,
+   "null_sd": 0.0215,
+   "months": 59,
+   "p_bh": 0.84
+  },
+  {
+   "region": "ranchi",
+   "plazas": 10,
+   "estimate": 0.0074,
+   "p_value": 0.8,
+   "n_placebo": 119,
+   "null_sd": 0.0185,
+   "months": 59,
+   "p_bh": 0.84
+  },
+  {
+   "region": "varanasi",
+   "plazas": 35,
+   "estimate": 0.0451,
+   "p_value": 0.4,
+   "n_placebo": 119,
+   "null_sd": 0.0415,
+   "months": 59,
+   "p_bh": 0.6462
+  },
+  {
+   "region": "vijayawada",
+   "plazas": 50,
+   "estimate": -0.0245,
+   "p_value": 0.3,
+   "n_placebo": 119,
+   "null_sd": 0.0239,
+   "months": 59,
+   "p_bh": 0.6364
+  }
+ ]
+}

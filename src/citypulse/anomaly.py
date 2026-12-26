@@ -14,7 +14,7 @@ from citypulse.signatures import WEEK, hour_of_week, recent_median
 YEAR = 52 * WEEK
 
 
-def _monthly(panel: pd.DataFrame, months: pd.PeriodIndex, score) -> pd.DataFrame:  # noqa: ANN001
+def _monthly(panel: pd.DataFrame, months: pd.PeriodIndex, score) -> pd.DataFrame:
     """Apply `score(past, block)` month by month, where `past` ends before the block starts."""
     out = []
     for m in months:

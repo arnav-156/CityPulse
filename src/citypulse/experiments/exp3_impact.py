@@ -32,7 +32,7 @@ def study(weeks: int = 4) -> tuple[im.EventStudy, pd.DataFrame]:
 def england() -> dict:
     es, events = study()
     # Same design on daytime speed: falling volume with falling speed means congestion or closure.
-    sp = panel("speed_mph").where(panel().index.hour.isin(range(7, 21))[:, None])
+    sp = panel("speed_mph").between_time("07:00", "20:00")
     speed = np.log(sp.groupby(sp.index.normalize()).mean())
     es_speed = im.EventStudy(speed, es.busy, es.venue)
     each, checks, profile = [], [], []
@@ -73,7 +73,8 @@ def england() -> dict:
                                  "speed_estimate": sp_r.get("estimate"), "speed_p": sp_r.get("p_value")})  # fmt: skip
     pt = pd.DataFrame(pooled)
     main_rows = pt.weeks == 4
-    pt.loc[main_rows, "p_bh"] = im.benjamini_hochberg(pt.loc[main_rows, "p_value"])
+    for c, adjusted in (("p_value", "p_bh"), ("speed_p", "speed_p_bh")):
+        pt.loc[main_rows, adjusted] = im.benjamini_hochberg(pt.loc[main_rows, c].astype(float))
     ch = pd.DataFrame(checks)
     prof = pd.DataFrame(profile).groupby(["event_name", "day"])["effect"].agg(["mean", "min", "max"])
     return {
@@ -133,7 +134,8 @@ def kumbh() -> dict:
                             ("control years before only", base["2025-02"], [2023, 2024])):  # fmt: skip
         e = im.excess_change(y, "2025-02", b, years)
         for radius in (50, 100, 200):
-            r = im.epicentre_effect(e, lat, lon, SANGAM, radius=radius)
+            # Only four plazas lie within 50 km, so placebo circles may be that small too.
+            r = im.epicentre_effect(e, lat, lon, SANGAM, radius=radius, min_plazas=4)
             out["sensitivity"].append({"variant": label, "radius_km": radius} | r)
 
     # Plaza passages above expectation. One trip can pass several plazas, so this is not visitors.

@@ -7,6 +7,7 @@ step, so differences in the results come from the models and not from the protoc
 Panels are wide frames: hourly local timestamps by location.
 """
 
+import os
 from collections.abc import Callable
 
 import lightgbm as lgb
@@ -14,6 +15,8 @@ import numpy as np
 import pandas as pd
 
 WEEK = 168
+# On a busy machine one thread is faster: LightGBM threads wait for each other. Results are identical.
+THREADS = int(os.environ.get("CITYPULSE_THREADS", "4"))
 Forecaster = Callable[[pd.DataFrame, pd.DatetimeIndex, pd.DatetimeIndex], pd.DataFrame]
 
 
@@ -27,7 +30,7 @@ def signature(panel: pd.DataFrame, quantiles: tuple[float, ...] = (0.1, 0.5, 0.9
     q.index.names = ["hour_of_week", "q"]
     out = q.stack().unstack("q")
     out.index.names = ["hour_of_week", "location"]
-    return out.swaplevel().sort_index().rename(columns=lambda c: f"q{int(round(c * 100)):02d}")
+    return out.swaplevel().sort_index().rename(columns=lambda c: f"q{round(c * 100):02d}")
 
 
 def _by_week(table: pd.DataFrame, index: pd.DatetimeIndex) -> pd.DataFrame:
@@ -103,7 +106,7 @@ def gradient_boosting(
     ok = y.notna().to_numpy() & x["ref"].notna().to_numpy()
     model = lgb.LGBMRegressor(
         objective="l1", n_estimators=200, learning_rate=0.05, num_leaves=31, min_child_samples=100,
-        subsample=0.8, subsample_freq=1, colsample_bytree=0.9, random_state=0, verbose=-1, n_jobs=4,
+        subsample=0.8, subsample_freq=1, colsample_bytree=0.9, random_state=0, verbose=-1, n_jobs=THREADS,
         deterministic=True, force_row_wise=True,
     )  # fmt: skip
     model.fit(x[ok], y[ok], categorical_feature=["loc", "dow"])

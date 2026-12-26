@@ -39,7 +39,7 @@ def coordinates(keys: pd.DataFrame, max_km: float = 250) -> pd.DataFrame:
     return m[["key", "latitude", "longitude", "piu_km"]].reset_index(drop=True)
 
 
-def km(lat1, lon1, lat2, lon2):  # noqa: ANN001, ANN201 - scalars or arrays
+def km(lat1, lon1, lat2, lon2):
     """Great-circle distance."""
     a1, o1, a2, o2 = (np.radians(v) for v in (lat1, lon1, lat2, lon2))
     h = np.sin((a2 - a1) / 2) ** 2 + np.cos(a1) * np.cos(a2) * np.sin((o2 - o1) / 2) ** 2

@@ -1,0 +1,2380 @@
+{
+ "events": [
+  {
+   "event_id": "british-grand-prix-2022",
+   "venue": "silverstone",
+   "status": "ok",
+   "estimate": -0.3862,
+   "placebo_sd": 0.0961,
+   "p_value": 0.0102,
+   "lo95": -0.6009,
+   "hi95": -0.1919,
+   "n_placebo": 196,
+   "n_treated": 3,
+   "n_control": 15,
+   "percent_change": -32.0365,
+   "speed_change_percent": -35.1981,
+   "speed_p": 0.0051,
+   "p_bh": 0.1066
+  },
+  {
+   "event_id": "british-grand-prix-2023",
+   "venue": "silverstone",
+   "status": "ok",
+   "estimate": -0.3776,
+   "placebo_sd": 0.0961,
+   "p_value": 0.0152,
+   "lo95": -0.5923,
+   "hi95": -0.1833,
+   "n_placebo": 196,
+   "n_treated": 3,
+   "n_control": 13,
+   "percent_change": -31.448,
+   "speed_change_percent": -24.6357,
+   "speed_p": 0.0051,
+   "p_bh": 0.1066
+  },
+  {
+   "event_id": "british-grand-prix-2024",
+   "venue": "silverstone",
+   "status": "ok",
+   "estimate": -0.352,
+   "placebo_sd": 0.0961,
+   "p_value": 0.0152,
+   "lo95": -0.5667,
+   "hi95": -0.1577,
+   "n_placebo": 196,
+   "n_treated": 3,
+   "n_control": 9,
+   "percent_change": -29.6703,
+   "speed_change_percent": -26.6818,
+   "speed_p": 0.0051,
+   "p_bh": 0.1066
+  },
+  {
+   "event_id": "british-grand-prix-2025",
+   "venue": "silverstone",
+   "status": "ok",
+   "estimate": -0.3478,
+   "placebo_sd": 0.0961,
+   "p_value": 0.0152,
+   "lo95": -0.5625,
+   "hi95": -0.1535,
+   "n_placebo": 196,
+   "n_treated": 3,
+   "n_control": 12,
+   "percent_change": -29.3726,
+   "speed_change_percent": -26.1167,
+   "speed_p": 0.0051,
+   "p_bh": 0.1066
+  },
+  {
+   "event_id": "glastonbury-festival-2022",
+   "venue": "glastonbury",
+   "status": "ok",
+   "estimate": -0.138,
+   "placebo_sd": 0.0837,
+   "p_value": 0.1036,
+   "lo95": -0.3757,
+   "hi95": -0.0016,
+   "n_placebo": 192,
+   "n_treated": 2,
+   "n_control": 15,
+   "percent_change": -12.8859,
+   "speed_change_percent": -0.6994,
+   "speed_p": 0.3523,
+   "p_bh": 0.4
+  },
+  {
+   "event_id": "glastonbury-festival-2023",
+   "venue": "glastonbury",
+   "status": "ok",
+   "estimate": -0.05,
+   "placebo_sd": 0.0837,
+   "p_value": 0.399,
+   "lo95": -0.2877,
+   "hi95": 0.0864,
+   "n_placebo": 192,
+   "n_treated": 3,
+   "n_control": 14,
+   "percent_change": -4.878,
+   "speed_change_percent": -0.4299,
+   "speed_p": 0.5596,
+   "p_bh": 0.5685
+  },
+  {
+   "event_id": "glastonbury-festival-2024",
+   "venue": "glastonbury",
+   "status": "ok",
+   "estimate": 0.0096,
+   "placebo_sd": 0.0837,
+   "p_value": 0.8912,
+   "lo95": -0.2281,
+   "hi95": 0.146,
+   "n_placebo": 192,
+   "n_treated": 3,
+   "n_control": 11,
+   "percent_change": 0.9687,
+   "speed_change_percent": -0.7905,
+   "speed_p": 0.3005,
+   "p_bh": 0.8912
+  },
+  {
+   "event_id": "glastonbury-festival-2025",
+   "venue": "glastonbury",
+   "status": "ok",
+   "estimate": -0.0926,
+   "placebo_sd": 0.0837,
+   "p_value": 0.171,
+   "lo95": -0.3303,
+   "hi95": 0.0438,
+   "n_placebo": 192,
+   "n_treated": 2,
+   "n_control": 14,
+   "percent_change": -8.841,
+   "speed_change_percent": -0.0191,
+   "speed_p": 0.9689,
+   "p_bh": 0.4
+  },
+  {
+   "event_id": "download-festival-2022",
+   "venue": "donington",
+   "status": "ok",
+   "estimate": 0.0595,
+   "placebo_sd": 0.0829,
+   "p_value": 0.2538,
+   "lo95": -0.0736,
+   "hi95": 0.199,
+   "n_placebo": 196,
+   "n_treated": 4,
+   "n_control": 14,
+   "percent_change": 6.1268,
+   "speed_change_percent": -0.8108,
+   "speed_p": 0.335,
+   "p_bh": 0.4442
+  },
+  {
+   "event_id": "download-festival-2023",
+   "venue": "donington",
+   "status": "ok",
+   "estimate": -0.0584,
+   "placebo_sd": 0.0677,
+   "p_value": 0.198,
+   "lo95": -0.1663,
+   "hi95": 0.0634,
+   "n_placebo": 196,
+   "n_treated": 4,
+   "n_control": 13,
+   "percent_change": -5.6699,
+   "speed_change_percent": -5.896,
+   "speed_p": 0.0051,
+   "p_bh": 0.4
+  },
+  {
+   "event_id": "download-festival-2024",
+   "venue": "donington",
+   "status": "ok",
+   "estimate": 0.051,
+   "placebo_sd": 0.0829,
+   "p_value": 0.3046,
+   "lo95": -0.0821,
+   "hi95": 0.1905,
+   "n_placebo": 196,
+   "n_treated": 4,
+   "n_control": 9,
+   "percent_change": 5.2343,
+   "speed_change_percent": -1.0546,
+   "speed_p": 0.2386,
+   "p_bh": 0.5016
+  },
+  {
+   "event_id": "download-festival-2025",
+   "venue": "donington",
+   "status": "ok",
+   "estimate": 0.0587,
+   "placebo_sd": 0.0829,
+   "p_value": 0.2538,
+   "lo95": -0.0744,
+   "hi95": 0.1982,
+   "n_placebo": 196,
+   "n_treated": 4,
+   "n_control": 12,
+   "percent_change": 6.0456,
+   "speed_change_percent": -0.3907,
+   "speed_p": 0.6345,
+   "p_bh": 0.4442
+  },
+  {
+   "event_id": "creamfields-2022",
+   "venue": "creamfields",
+   "status": "ok",
+   "estimate": 0.079,
+   "placebo_sd": 0.2122,
+   "p_value": 0.1777,
+   "lo95": -0.2852,
+   "hi95": 0.2071,
+   "n_placebo": 196,
+   "n_treated": 2,
+   "n_control": 15,
+   "percent_change": 8.2249,
+   "speed_change_percent": -2.839,
+   "speed_p": 0.0711,
+   "p_bh": 0.4
+  },
+  {
+   "event_id": "creamfields-2023",
+   "venue": "creamfields",
+   "status": "ok",
+   "estimate": -0.0239,
+   "placebo_sd": 0.2122,
+   "p_value": 0.5076,
+   "lo95": -0.3882,
+   "hi95": 0.1042,
+   "n_placebo": 196,
+   "n_treated": 3,
+   "n_control": 14,
+   "percent_change": -2.3617,
+   "speed_change_percent": -7.0253,
+   "speed_p": 0.0305,
+   "p_bh": 0.6461
+  },
+  {
+   "event_id": "creamfields-2024",
+   "venue": "creamfields",
+   "status": "ok",
+   "estimate": -0.006,
+   "placebo_sd": 0.2122,
+   "p_value": 0.8579,
+   "lo95": -0.3703,
+   "hi95": 0.1221,
+   "n_placebo": 196,
+   "n_treated": 2,
+   "n_control": 14,
+   "percent_change": -0.6004,
+   "speed_change_percent": -1.0686,
+   "speed_p": 0.3807,
+   "p_bh": 0.8896
+  },
+  {
+   "event_id": "creamfields-2025",
+   "venue": "creamfields",
+   "status": "ok",
+   "estimate": 0.033,
+   "placebo_sd": 0.2122,
+   "p_value": 0.4264,
+   "lo95": -0.3313,
+   "hi95": 0.1611,
+   "n_placebo": 196,
+   "n_treated": 2,
+   "n_control": 12,
+   "percent_change": 3.3532,
+   "speed_change_percent": -2.0511,
+   "speed_p": 0.1371,
+   "p_bh": 0.5685
+  },
+  {
+   "event_id": "goodwood-festival-of-speed-2022",
+   "venue": "goodwood",
+   "status": "ok",
+   "estimate": 0.0556,
+   "placebo_sd": 0.0619,
+   "p_value": 0.2,
+   "lo95": -0.063,
+   "hi95": 0.1629,
+   "n_placebo": 174,
+   "n_treated": 3,
+   "n_control": 12,
+   "percent_change": 5.7172,
+   "speed_change_percent": -3.2893,
+   "speed_p": 0.0343,
+   "p_bh": 0.4
+  },
+  {
+   "event_id": "goodwood-festival-of-speed-2023",
+   "venue": "goodwood",
+   "status": "ok",
+   "estimate": 0.0068,
+   "placebo_sd": 0.0619,
+   "p_value": 0.7714,
+   "lo95": -0.1119,
+   "hi95": 0.1141,
+   "n_placebo": 174,
+   "n_treated": 2,
+   "n_control": 13,
+   "percent_change": 0.6793,
+   "speed_change_percent": -5.0536,
+   "speed_p": 0.0171,
+   "p_bh": 0.864
+  },
+  {
+   "event_id": "goodwood-festival-of-speed-2024",
+   "venue": "goodwood",
+   "status": "ok",
+   "estimate": 0.129,
+   "placebo_sd": 0.0619,
+   "p_value": 0.04,
+   "lo95": 0.0103,
+   "hi95": 0.2363,
+   "n_placebo": 174,
+   "n_treated": 1,
+   "n_control": 13,
+   "percent_change": 13.7637,
+   "speed_change_percent": -1.6754,
+   "speed_p": 0.12,
+   "p_bh": 0.224
+  },
+  {
+   "event_id": "goodwood-festival-of-speed-2025",
+   "venue": "goodwood",
+   "status": "ok",
+   "estimate": 0.0535,
+   "placebo_sd": 0.0619,
+   "p_value": 0.2,
+   "lo95": -0.0652,
+   "hi95": 0.1608,
+   "n_placebo": 174,
+   "n_treated": 2,
+   "n_control": 13,
+   "percent_change": 5.4922,
+   "speed_change_percent": -1.2234,
+   "speed_p": 0.2171,
+   "p_bh": 0.4
+  },
+  {
+   "event_id": "goodwood-revival-2022",
+   "venue": "goodwood",
+   "status": "ok",
+   "estimate": -0.016,
+   "placebo_sd": 0.0801,
+   "p_value": 0.6629,
+   "lo95": -0.1701,
+   "hi95": 0.1289,
+   "n_placebo": 174,
+   "n_treated": 2,
+   "n_control": 13,
+   "percent_change": -1.5862,
+   "speed_change_percent": -2.9037,
+   "speed_p": 0.04,
+   "p_bh": 0.7733
+  },
+  {
+   "event_id": "goodwood-revival-2023",
+   "venue": "goodwood",
+   "status": "ok",
+   "estimate": 0.0741,
+   "placebo_sd": 0.0801,
+   "p_value": 0.1543,
+   "lo95": -0.08,
+   "hi95": 0.219,
+   "n_placebo": 174,
+   "n_treated": 2,
+   "n_control": 15,
+   "percent_change": 7.6925,
+   "speed_change_percent": -3.9853,
+   "speed_p": 0.0229,
+   "p_bh": 0.4
+  },
+  {
+   "event_id": "goodwood-revival-2024",
+   "venue": "goodwood",
+   "status": "ok",
+   "estimate": 0.0746,
+   "placebo_sd": 0.0801,
+   "p_value": 0.1543,
+   "lo95": -0.0796,
+   "hi95": 0.2195,
+   "n_placebo": 174,
+   "n_treated": 2,
+   "n_control": 14,
+   "percent_change": 7.7454,
+   "speed_change_percent": -1.4527,
+   "speed_p": 0.1486,
+   "p_bh": 0.4
+  },
+  {
+   "event_id": "goodwood-revival-2025",
+   "venue": "goodwood",
+   "status": "ok",
+   "estimate": 0.0232,
+   "placebo_sd": 0.0801,
+   "p_value": 0.5429,
+   "lo95": -0.131,
+   "hi95": 0.1681,
+   "n_placebo": 174,
+   "n_treated": 1,
+   "n_control": 11,
+   "percent_change": 2.3426,
+   "speed_change_percent": -0.1431,
+   "speed_p": 0.9086,
+   "p_bh": 0.6609
+  },
+  {
+   "event_id": "grand-national-2022",
+   "venue": "aintree",
+   "status": "ok",
+   "estimate": 0.0441,
+   "placebo_sd": 0.0634,
+   "p_value": 0.3228,
+   "lo95": -0.0379,
+   "hi95": 0.1714,
+   "n_placebo": 188,
+   "n_treated": 2,
+   "n_control": 16,
+   "percent_change": 4.5119,
+   "speed_change_percent": -0.2779,
+   "speed_p": 0.7619,
+   "p_bh": 0.5021
+  },
+  {
+   "event_id": "grand-national-2023",
+   "venue": "aintree",
+   "status": "ok",
+   "estimate": 0.0071,
+   "placebo_sd": 0.0634,
+   "p_value": 0.8571,
+   "lo95": -0.0749,
+   "hi95": 0.1344,
+   "n_placebo": 188,
+   "n_treated": 2,
+   "n_control": 15,
+   "percent_change": 0.7171,
+   "speed_change_percent": -1.4774,
+   "speed_p": 0.2063,
+   "p_bh": 0.8896
+  },
+  {
+   "event_id": "grand-national-2024",
+   "venue": "aintree",
+   "status": "ok",
+   "estimate": 0.0369,
+   "placebo_sd": 0.0634,
+   "p_value": 0.4233,
+   "lo95": -0.0452,
+   "hi95": 0.1642,
+   "n_placebo": 188,
+   "n_treated": 1,
+   "n_control": 13,
+   "percent_change": 3.7596,
+   "speed_change_percent": -0.6843,
+   "speed_p": 0.5238,
+   "p_bh": 0.5685
+  },
+  {
+   "event_id": "grand-national-2025",
+   "venue": "aintree",
+   "status": "ok",
+   "estimate": 0.0733,
+   "placebo_sd": 0.0634,
+   "p_value": 0.1481,
+   "lo95": -0.0087,
+   "hi95": 0.2006,
+   "n_placebo": 188,
+   "n_treated": 4,
+   "n_control": 13,
+   "percent_change": 7.6106,
+   "speed_change_percent": -0.5088,
+   "speed_p": 0.5873,
+   "p_bh": 0.4
+  }
+ ],
+ "pooled": [
+  {
+   "event_name": "British Grand Prix",
+   "venue": "silverstone",
+   "weeks": 4,
+   "estimate": -0.3659,
+   "placebo_sd": 0.0469,
+   "p_value": 0.0002,
+   "lo95": -0.4665,
+   "hi95": -0.2719,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": -30.6411,
+   "speed_estimate": -0.3324,
+   "speed_p": 0.0002,
+   "p_bh": 0.0014
+  },
+  {
+   "event_name": "Creamfields",
+   "venue": "creamfields",
+   "weeks": 4,
+   "estimate": 0.0205,
+   "placebo_sd": 0.1015,
+   "p_value": 0.5764,
+   "lo95": -0.1258,
+   "hi95": 0.3698,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": 2.0737,
+   "speed_estimate": -0.0333,
+   "speed_p": 0.0124,
+   "p_bh": 0.5764
+  },
+  {
+   "event_name": "Download Festival",
+   "venue": "donington",
+   "weeks": 4,
+   "estimate": 0.0277,
+   "placebo_sd": 0.0365,
+   "p_value": 0.3338,
+   "lo95": -0.077,
+   "hi95": 0.0841,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": 2.809,
+   "speed_estimate": -0.0209,
+   "speed_p": 0.0004,
+   "p_bh": 0.3894
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "venue": "glastonbury",
+   "weeks": 4,
+   "estimate": -0.0677,
+   "placebo_sd": 0.0417,
+   "p_value": 0.105,
+   "lo95": -0.1651,
+   "hi95": 0.0015,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": -6.5479,
+   "speed_estimate": -0.0049,
+   "speed_p": 0.2914,
+   "p_bh": 0.245
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "venue": "goodwood",
+   "weeks": 4,
+   "estimate": 0.0612,
+   "placebo_sd": 0.0302,
+   "p_value": 0.0684,
+   "lo95": -0.0275,
+   "hi95": 0.1052,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": 6.3108,
+   "speed_estimate": -0.0286,
+   "speed_p": 0.0078,
+   "p_bh": 0.2394
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "venue": "goodwood",
+   "weeks": 4,
+   "estimate": 0.039,
+   "placebo_sd": 0.0388,
+   "p_value": 0.1938,
+   "lo95": -0.0786,
+   "hi95": 0.094,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": 3.9738,
+   "speed_estimate": -0.0216,
+   "speed_p": 0.0046,
+   "p_bh": 0.2713
+  },
+  {
+   "event_name": "Grand National",
+   "venue": "aintree",
+   "weeks": 4,
+   "estimate": 0.0404,
+   "placebo_sd": 0.0317,
+   "p_value": 0.1642,
+   "lo95": -0.0251,
+   "hi95": 0.1103,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": 4.1209,
+   "speed_estimate": -0.0074,
+   "speed_p": 0.248,
+   "p_bh": 0.2713
+  },
+  {
+   "event_name": "British Grand Prix",
+   "venue": "silverstone",
+   "weeks": 2,
+   "estimate": -0.3662,
+   "placebo_sd": 0.0495,
+   "p_value": 0.0002,
+   "lo95": -0.4787,
+   "hi95": -0.27,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": -30.6608,
+   "speed_estimate": null,
+   "speed_p": null,
+   "p_bh": null
+  },
+  {
+   "event_name": "Creamfields",
+   "venue": "creamfields",
+   "weeks": 2,
+   "estimate": 0.0187,
+   "placebo_sd": 0.1009,
+   "p_value": 0.5614,
+   "lo95": -0.1638,
+   "hi95": 0.3118,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": 1.8896,
+   "speed_estimate": null,
+   "speed_p": null,
+   "p_bh": null
+  },
+  {
+   "event_name": "Download Festival",
+   "venue": "donington",
+   "weeks": 2,
+   "estimate": 0.0635,
+   "placebo_sd": 0.0406,
+   "p_value": 0.0932,
+   "lo95": -0.0526,
+   "hi95": 0.1308,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": 6.5607,
+   "speed_estimate": null,
+   "speed_p": null,
+   "p_bh": null
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "venue": "glastonbury",
+   "weeks": 2,
+   "estimate": -0.0314,
+   "placebo_sd": 0.0407,
+   "p_value": 0.3834,
+   "lo95": -0.1317,
+   "hi95": 0.0386,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": -3.0948,
+   "speed_estimate": null,
+   "speed_p": null,
+   "p_bh": null
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "venue": "goodwood",
+   "weeks": 2,
+   "estimate": 0.0716,
+   "placebo_sd": 0.0323,
+   "p_value": 0.0614,
+   "lo95": -0.0187,
+   "hi95": 0.1259,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": 7.4202,
+   "speed_estimate": null,
+   "speed_p": null,
+   "p_bh": null
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "venue": "goodwood",
+   "weeks": 2,
+   "estimate": 0.0364,
+   "placebo_sd": 0.0416,
+   "p_value": 0.227,
+   "lo95": -0.086,
+   "hi95": 0.1069,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": 3.7098,
+   "speed_estimate": null,
+   "speed_p": null,
+   "p_bh": null
+  },
+  {
+   "event_name": "Grand National",
+   "venue": "aintree",
+   "weeks": 2,
+   "estimate": 0.0702,
+   "placebo_sd": 0.0327,
+   "p_value": 0.0462,
+   "lo95": 0.0045,
+   "hi95": 0.1411,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": 7.27,
+   "speed_estimate": null,
+   "speed_p": null,
+   "p_bh": null
+  },
+  {
+   "event_name": "British Grand Prix",
+   "venue": "silverstone",
+   "weeks": 6,
+   "estimate": -0.3505,
+   "placebo_sd": 0.0463,
+   "p_value": 0.0002,
+   "lo95": -0.4488,
+   "hi95": -0.2554,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": -29.5654,
+   "speed_estimate": null,
+   "speed_p": null,
+   "p_bh": null
+  },
+  {
+   "event_name": "Creamfields",
+   "venue": "creamfields",
+   "weeks": 6,
+   "estimate": 0.031,
+   "placebo_sd": 0.1008,
+   "p_value": 0.4648,
+   "lo95": -0.0787,
+   "hi95": 0.3976,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": 3.15,
+   "speed_estimate": null,
+   "speed_p": null,
+   "p_bh": null
+  },
+  {
+   "event_name": "Download Festival",
+   "venue": "donington",
+   "weeks": 6,
+   "estimate": 0.0315,
+   "placebo_sd": 0.0376,
+   "p_value": 0.2702,
+   "lo95": -0.0793,
+   "hi95": 0.0895,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": 3.1976,
+   "speed_estimate": null,
+   "speed_p": null,
+   "p_bh": null
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "venue": "glastonbury",
+   "weeks": 6,
+   "estimate": -0.0776,
+   "placebo_sd": 0.0433,
+   "p_value": 0.0786,
+   "lo95": -0.1754,
+   "hi95": -0.0025,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": -7.4685,
+   "speed_estimate": null,
+   "speed_p": null,
+   "p_bh": null
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "venue": "goodwood",
+   "weeks": 6,
+   "estimate": 0.0626,
+   "placebo_sd": 0.0298,
+   "p_value": 0.0694,
+   "lo95": -0.0299,
+   "hi95": 0.0984,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": 6.4555,
+   "speed_estimate": null,
+   "speed_p": null,
+   "p_bh": null
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "venue": "goodwood",
+   "weeks": 6,
+   "estimate": 0.0339,
+   "placebo_sd": 0.0384,
+   "p_value": 0.2028,
+   "lo95": -0.0897,
+   "hi95": 0.0786,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": 3.444,
+   "speed_estimate": null,
+   "speed_p": null,
+   "p_bh": null
+  },
+  {
+   "event_name": "Grand National",
+   "venue": "aintree",
+   "weeks": 6,
+   "estimate": 0.0307,
+   "placebo_sd": 0.0328,
+   "p_value": 0.2838,
+   "lo95": -0.0363,
+   "hi95": 0.0997,
+   "n_placebo": 4999,
+   "editions": 4,
+   "percent_change": 3.1222,
+   "speed_estimate": null,
+   "speed_p": null,
+   "p_bh": null
+  }
+ ],
+ "neighbouring_weeks": {
+  "tests": 112,
+  "share_p_below_0.05": 0.0179,
+  "rows": [
+   {
+    "event_id": "british-grand-prix-2022",
+    "shift_days": -14,
+    "estimate": 0.0227,
+    "p_value": 0.6735
+   },
+   {
+    "event_id": "british-grand-prix-2022",
+    "shift_days": -7,
+    "estimate": 0.0302,
+    "p_value": 0.5939
+   },
+   {
+    "event_id": "british-grand-prix-2022",
+    "shift_days": 7,
+    "estimate": -0.0394,
+    "p_value": 0.4924
+   },
+   {
+    "event_id": "british-grand-prix-2022",
+    "shift_days": 14,
+    "estimate": 0.0093,
+    "p_value": 0.852
+   },
+   {
+    "event_id": "british-grand-prix-2023",
+    "shift_days": -14,
+    "estimate": 0.0347,
+    "p_value": 0.5357
+   },
+   {
+    "event_id": "british-grand-prix-2023",
+    "shift_days": -7,
+    "estimate": 0.016,
+    "p_value": 0.7665
+   },
+   {
+    "event_id": "british-grand-prix-2023",
+    "shift_days": 7,
+    "estimate": -0.0048,
+    "p_value": 0.9391
+   },
+   {
+    "event_id": "british-grand-prix-2023",
+    "shift_days": 14,
+    "estimate": -0.0114,
+    "p_value": 0.8163
+   },
+   {
+    "event_id": "british-grand-prix-2024",
+    "shift_days": -14,
+    "estimate": -0.0135,
+    "p_value": 0.7908
+   },
+   {
+    "event_id": "british-grand-prix-2024",
+    "shift_days": -7,
+    "estimate": -0.0464,
+    "p_value": 0.4112
+   },
+   {
+    "event_id": "british-grand-prix-2024",
+    "shift_days": 7,
+    "estimate": -0.0151,
+    "p_value": 0.7716
+   },
+   {
+    "event_id": "british-grand-prix-2024",
+    "shift_days": 14,
+    "estimate": 0.0887,
+    "p_value": 0.2194
+   },
+   {
+    "event_id": "british-grand-prix-2025",
+    "shift_days": -14,
+    "estimate": 0.0177,
+    "p_value": 0.7602
+   },
+   {
+    "event_id": "british-grand-prix-2025",
+    "shift_days": -7,
+    "estimate": 0.0058,
+    "p_value": 0.9137
+   },
+   {
+    "event_id": "british-grand-prix-2025",
+    "shift_days": 7,
+    "estimate": -0.0433,
+    "p_value": 0.4518
+   },
+   {
+    "event_id": "british-grand-prix-2025",
+    "shift_days": 14,
+    "estimate": 0.0182,
+    "p_value": 0.7551
+   },
+   {
+    "event_id": "glastonbury-festival-2022",
+    "shift_days": -14,
+    "estimate": -0.0484,
+    "p_value": 0.401
+   },
+   {
+    "event_id": "glastonbury-festival-2022",
+    "shift_days": -7,
+    "estimate": -0.0337,
+    "p_value": 0.5492
+   },
+   {
+    "event_id": "glastonbury-festival-2022",
+    "shift_days": 7,
+    "estimate": -0.0736,
+    "p_value": 0.2487
+   },
+   {
+    "event_id": "glastonbury-festival-2022",
+    "shift_days": 14,
+    "estimate": -0.0115,
+    "p_value": 0.8342
+   },
+   {
+    "event_id": "glastonbury-festival-2023",
+    "shift_days": -14,
+    "estimate": -0.1298,
+    "p_value": 0.1094
+   },
+   {
+    "event_id": "glastonbury-festival-2023",
+    "shift_days": -7,
+    "estimate": -0.062,
+    "p_value": 0.3264
+   },
+   {
+    "event_id": "glastonbury-festival-2023",
+    "shift_days": 7,
+    "estimate": -0.0203,
+    "p_value": 0.6839
+   },
+   {
+    "event_id": "glastonbury-festival-2023",
+    "shift_days": 14,
+    "estimate": -0.0475,
+    "p_value": 0.4041
+   },
+   {
+    "event_id": "glastonbury-festival-2024",
+    "shift_days": -14,
+    "estimate": -0.0517,
+    "p_value": 0.3958
+   },
+   {
+    "event_id": "glastonbury-festival-2024",
+    "shift_days": -7,
+    "estimate": -0.0426,
+    "p_value": 0.4301
+   },
+   {
+    "event_id": "glastonbury-festival-2024",
+    "shift_days": 7,
+    "estimate": 0.0119,
+    "p_value": 0.829
+   },
+   {
+    "event_id": "glastonbury-festival-2024",
+    "shift_days": 14,
+    "estimate": 0.0133,
+    "p_value": 0.7979
+   },
+   {
+    "event_id": "glastonbury-festival-2025",
+    "shift_days": -14,
+    "estimate": -0.0338,
+    "p_value": 0.5521
+   },
+   {
+    "event_id": "glastonbury-festival-2025",
+    "shift_days": -7,
+    "estimate": 0.0202,
+    "p_value": 0.6839
+   },
+   {
+    "event_id": "glastonbury-festival-2025",
+    "shift_days": 7,
+    "estimate": -0.034,
+    "p_value": 0.5492
+   },
+   {
+    "event_id": "glastonbury-festival-2025",
+    "shift_days": 14,
+    "estimate": -0.0198,
+    "p_value": 0.7047
+   },
+   {
+    "event_id": "download-festival-2022",
+    "shift_days": -14,
+    "estimate": -0.05,
+    "p_value": 0.3163
+   },
+   {
+    "event_id": "download-festival-2022",
+    "shift_days": -7,
+    "estimate": -0.0864,
+    "p_value": 0.1269
+   },
+   {
+    "event_id": "download-festival-2022",
+    "shift_days": 7,
+    "estimate": 0.0163,
+    "p_value": 0.6599
+   },
+   {
+    "event_id": "download-festival-2022",
+    "shift_days": 14,
+    "estimate": -0.0134,
+    "p_value": 0.7245
+   },
+   {
+    "event_id": "download-festival-2023",
+    "shift_days": -14,
+    "estimate": -0.0533,
+    "p_value": 0.2041
+   },
+   {
+    "event_id": "download-festival-2023",
+    "shift_days": -7,
+    "estimate": -0.1473,
+    "p_value": 0.0305
+   },
+   {
+    "event_id": "download-festival-2023",
+    "shift_days": 7,
+    "estimate": -0.0309,
+    "p_value": 0.4162
+   },
+   {
+    "event_id": "download-festival-2023",
+    "shift_days": 14,
+    "estimate": -0.0001,
+    "p_value": 0.9847
+   },
+   {
+    "event_id": "download-festival-2024",
+    "shift_days": -14,
+    "estimate": -0.0507,
+    "p_value": 0.3061
+   },
+   {
+    "event_id": "download-festival-2024",
+    "shift_days": -7,
+    "estimate": 0.0084,
+    "p_value": 0.8071
+   },
+   {
+    "event_id": "download-festival-2024",
+    "shift_days": 7,
+    "estimate": 0.0078,
+    "p_value": 0.8274
+   },
+   {
+    "event_id": "download-festival-2024",
+    "shift_days": 14,
+    "estimate": 0.0399,
+    "p_value": 0.3776
+   },
+   {
+    "event_id": "download-festival-2025",
+    "shift_days": -14,
+    "estimate": 0.0086,
+    "p_value": 0.801
+   },
+   {
+    "event_id": "download-festival-2025",
+    "shift_days": -7,
+    "estimate": 0.0243,
+    "p_value": 0.5381
+   },
+   {
+    "event_id": "download-festival-2025",
+    "shift_days": 7,
+    "estimate": -0.014,
+    "p_value": 0.7157
+   },
+   {
+    "event_id": "download-festival-2025",
+    "shift_days": 14,
+    "estimate": 0.0153,
+    "p_value": 0.6735
+   },
+   {
+    "event_id": "creamfields-2022",
+    "shift_days": -14,
+    "estimate": 0.0575,
+    "p_value": 0.2398
+   },
+   {
+    "event_id": "creamfields-2022",
+    "shift_days": -7,
+    "estimate": 0.0222,
+    "p_value": 0.5228
+   },
+   {
+    "event_id": "creamfields-2022",
+    "shift_days": 7,
+    "estimate": 0.3441,
+    "p_value": 0.0558
+   },
+   {
+    "event_id": "creamfields-2022",
+    "shift_days": 14,
+    "estimate": 0.0615,
+    "p_value": 0.2245
+   },
+   {
+    "event_id": "creamfields-2023",
+    "shift_days": -14,
+    "estimate": -0.0041,
+    "p_value": 0.8827
+   },
+   {
+    "event_id": "creamfields-2023",
+    "shift_days": -7,
+    "estimate": 0.0138,
+    "p_value": 0.7107
+   },
+   {
+    "event_id": "creamfields-2023",
+    "shift_days": 7,
+    "estimate": 0.032,
+    "p_value": 0.4264
+   },
+   {
+    "event_id": "creamfields-2023",
+    "shift_days": 14,
+    "estimate": 0.0077,
+    "p_value": 0.8316
+   },
+   {
+    "event_id": "creamfields-2024",
+    "shift_days": -14,
+    "estimate": 0.0591,
+    "p_value": 0.2296
+   },
+   {
+    "event_id": "creamfields-2024",
+    "shift_days": -7,
+    "estimate": -0.0403,
+    "p_value": 0.3401
+   },
+   {
+    "event_id": "creamfields-2024",
+    "shift_days": 7,
+    "estimate": 0.0497,
+    "p_value": 0.3046
+   },
+   {
+    "event_id": "creamfields-2024",
+    "shift_days": 14,
+    "estimate": 0.0057,
+    "p_value": 0.8673
+   },
+   {
+    "event_id": "creamfields-2025",
+    "shift_days": -14,
+    "estimate": 0.0149,
+    "p_value": 0.6888
+   },
+   {
+    "event_id": "creamfields-2025",
+    "shift_days": -7,
+    "estimate": 0.0433,
+    "p_value": 0.335
+   },
+   {
+    "event_id": "creamfields-2025",
+    "shift_days": 7,
+    "estimate": 0.0214,
+    "p_value": 0.533
+   },
+   {
+    "event_id": "creamfields-2025",
+    "shift_days": 14,
+    "estimate": -0.0073,
+    "p_value": 0.8367
+   },
+   {
+    "event_id": "goodwood-festival-of-speed-2022",
+    "shift_days": -14,
+    "estimate": -0.0327,
+    "p_value": 0.3851
+   },
+   {
+    "event_id": "goodwood-festival-of-speed-2022",
+    "shift_days": -7,
+    "estimate": 0.0006,
+    "p_value": 0.9771
+   },
+   {
+    "event_id": "goodwood-festival-of-speed-2022",
+    "shift_days": 7,
+    "estimate": -0.021,
+    "p_value": 0.52
+   },
+   {
+    "event_id": "goodwood-festival-of-speed-2022",
+    "shift_days": 14,
+    "estimate": 0.0048,
+    "p_value": 0.8563
+   },
+   {
+    "event_id": "goodwood-festival-of-speed-2023",
+    "shift_days": -14,
+    "estimate": -0.0174,
+    "p_value": 0.592
+   },
+   {
+    "event_id": "goodwood-festival-of-speed-2023",
+    "shift_days": -7,
+    "estimate": 0.0349,
+    "p_value": 0.3543
+   },
+   {
+    "event_id": "goodwood-festival-of-speed-2023",
+    "shift_days": 7,
+    "estimate": -0.0361,
+    "p_value": 0.3486
+   },
+   {
+    "event_id": "goodwood-festival-of-speed-2023",
+    "shift_days": 14,
+    "estimate": -0.0052,
+    "p_value": 0.8506
+   },
+   {
+    "event_id": "goodwood-festival-of-speed-2024",
+    "shift_days": -14,
+    "estimate": 0.016,
+    "p_value": 0.6034
+   },
+   {
+    "event_id": "goodwood-festival-of-speed-2024",
+    "shift_days": -7,
+    "estimate": -0.0168,
+    "p_value": 0.5943
+   },
+   {
+    "event_id": "goodwood-festival-of-speed-2024",
+    "shift_days": 7,
+    "estimate": -0.0112,
+    "p_value": 0.6914
+   },
+   {
+    "event_id": "goodwood-festival-of-speed-2024",
+    "shift_days": 14,
+    "estimate": -0.0221,
+    "p_value": 0.4885
+   },
+   {
+    "event_id": "goodwood-festival-of-speed-2025",
+    "shift_days": -14,
+    "estimate": -0.0048,
+    "p_value": 0.8563
+   },
+   {
+    "event_id": "goodwood-festival-of-speed-2025",
+    "shift_days": -7,
+    "estimate": -0.0162,
+    "p_value": 0.6057
+   },
+   {
+    "event_id": "goodwood-festival-of-speed-2025",
+    "shift_days": 7,
+    "estimate": 0.021,
+    "p_value": 0.52
+   },
+   {
+    "event_id": "goodwood-festival-of-speed-2025",
+    "shift_days": 14,
+    "estimate": -0.0021,
+    "p_value": 0.9483
+   },
+   {
+    "event_id": "goodwood-revival-2022",
+    "shift_days": -14,
+    "estimate": -0.0845,
+    "p_value": 0.1034
+   },
+   {
+    "event_id": "goodwood-revival-2022",
+    "shift_days": -7,
+    "estimate": -0.0066,
+    "p_value": 0.84
+   },
+   {
+    "event_id": "goodwood-revival-2022",
+    "shift_days": 7,
+    "estimate": -0.0787,
+    "p_value": 0.1371
+   },
+   {
+    "event_id": "goodwood-revival-2022",
+    "shift_days": 14,
+    "estimate": 0.2749,
+    "p_value": 0.023
+   },
+   {
+    "event_id": "goodwood-revival-2023",
+    "shift_days": -14,
+    "estimate": -0.0171,
+    "p_value": 0.6494
+   },
+   {
+    "event_id": "goodwood-revival-2023",
+    "shift_days": -7,
+    "estimate": 0.0079,
+    "p_value": 0.8114
+   },
+   {
+    "event_id": "goodwood-revival-2023",
+    "shift_days": 7,
+    "estimate": -0.037,
+    "p_value": 0.3886
+   },
+   {
+    "event_id": "goodwood-revival-2023",
+    "shift_days": 14,
+    "estimate": 0.096,
+    "p_value": 0.092
+   },
+   {
+    "event_id": "goodwood-revival-2024",
+    "shift_days": -14,
+    "estimate": -0.0136,
+    "p_value": 0.7184
+   },
+   {
+    "event_id": "goodwood-revival-2024",
+    "shift_days": -7,
+    "estimate": -0.0185,
+    "p_value": 0.6343
+   },
+   {
+    "event_id": "goodwood-revival-2024",
+    "shift_days": 7,
+    "estimate": -0.0547,
+    "p_value": 0.2343
+   },
+   {
+    "event_id": "goodwood-revival-2024",
+    "shift_days": 14,
+    "estimate": -0.0795,
+    "p_value": 0.1379
+   },
+   {
+    "event_id": "goodwood-revival-2025",
+    "shift_days": -14,
+    "estimate": -0.0162,
+    "p_value": 0.6667
+   },
+   {
+    "event_id": "goodwood-revival-2025",
+    "shift_days": -7,
+    "estimate": 0.012,
+    "p_value": 0.7314
+   },
+   {
+    "event_id": "goodwood-revival-2025",
+    "shift_days": 7,
+    "estimate": -0.0163,
+    "p_value": 0.6629
+   },
+   {
+    "event_id": "goodwood-revival-2025",
+    "shift_days": 14,
+    "estimate": 0.0326,
+    "p_value": 0.431
+   },
+   {
+    "event_id": "grand-national-2022",
+    "shift_days": -14,
+    "estimate": 0.0617,
+    "p_value": 0.2021
+   },
+   {
+    "event_id": "grand-national-2022",
+    "shift_days": -7,
+    "estimate": 0.0402,
+    "p_value": 0.3598
+   },
+   {
+    "event_id": "grand-national-2022",
+    "shift_days": 7,
+    "estimate": -0.0856,
+    "p_value": 0.1111
+   },
+   {
+    "event_id": "grand-national-2022",
+    "shift_days": 14,
+    "estimate": 0.0013,
+    "p_value": 0.9734
+   },
+   {
+    "event_id": "grand-national-2023",
+    "shift_days": -14,
+    "estimate": 0.0102,
+    "p_value": 0.8191
+   },
+   {
+    "event_id": "grand-national-2023",
+    "shift_days": -7,
+    "estimate": -0.0967,
+    "p_value": 0.0899
+   },
+   {
+    "event_id": "grand-national-2023",
+    "shift_days": 7,
+    "estimate": -0.0775,
+    "p_value": 0.1429
+   },
+   {
+    "event_id": "grand-national-2023",
+    "shift_days": 14,
+    "estimate": -0.0995,
+    "p_value": 0.0745
+   },
+   {
+    "event_id": "grand-national-2024",
+    "shift_days": -14,
+    "estimate": -0.1127,
+    "p_value": 0.0532
+   },
+   {
+    "event_id": "grand-national-2024",
+    "shift_days": -7,
+    "estimate": -0.0012,
+    "p_value": 0.9735
+   },
+   {
+    "event_id": "grand-national-2024",
+    "shift_days": 7,
+    "estimate": -0.0726,
+    "p_value": 0.1534
+   },
+   {
+    "event_id": "grand-national-2024",
+    "shift_days": 14,
+    "estimate": 0.0573,
+    "p_value": 0.234
+   },
+   {
+    "event_id": "grand-national-2025",
+    "shift_days": -14,
+    "estimate": 0.0219,
+    "p_value": 0.633
+   },
+   {
+    "event_id": "grand-national-2025",
+    "shift_days": -7,
+    "estimate": 0.0027,
+    "p_value": 0.9312
+   },
+   {
+    "event_id": "grand-national-2025",
+    "shift_days": 7,
+    "estimate": -0.053,
+    "p_value": 0.2593
+   },
+   {
+    "event_id": "grand-national-2025",
+    "shift_days": 14,
+    "estimate": -0.0916,
+    "p_value": 0.0904
+   }
+  ]
+ },
+ "daily_profile": [
+  {
+   "event_name": "British Grand Prix",
+   "day": -7,
+   "mean": 0.0128,
+   "min": -0.0328,
+   "max": 0.069
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": -6,
+   "mean": -0.0155,
+   "min": -0.0749,
+   "max": 0.0062
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": -5,
+   "mean": 0.0069,
+   "min": -0.0316,
+   "max": 0.043
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": -4,
+   "mean": 0.0562,
+   "min": 0.0134,
+   "max": 0.1017
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": -3,
+   "mean": 0.0665,
+   "min": 0.0287,
+   "max": 0.1066
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": -2,
+   "mean": 0.1276,
+   "min": 0.0679,
+   "max": 0.1784
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": -1,
+   "mean": 0.1536,
+   "min": 0.0747,
+   "max": 0.2023
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": 0,
+   "mean": -0.0314,
+   "min": -0.1079,
+   "max": 0.0543
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": 1,
+   "mean": -0.5893,
+   "min": -0.6133,
+   "max": -0.5472
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": 2,
+   "mean": -0.4769,
+   "min": -0.5125,
+   "max": -0.4008
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": 3,
+   "mean": 0.0251,
+   "min": 0.0035,
+   "max": 0.0493
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": 4,
+   "mean": 0.0566,
+   "min": 0.0255,
+   "max": 0.0764
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": 5,
+   "mean": 0.0161,
+   "min": -0.0093,
+   "max": 0.0402
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": 6,
+   "mean": 0.0079,
+   "min": -0.0602,
+   "max": 0.0674
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": 7,
+   "mean": -0.0055,
+   "min": -0.0418,
+   "max": 0.0337
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": 8,
+   "mean": -0.048,
+   "min": -0.1014,
+   "max": -0.0146
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": 9,
+   "mean": -0.0235,
+   "min": -0.0432,
+   "max": 0.0137
+  },
+  {
+   "event_name": "British Grand Prix",
+   "day": 10,
+   "mean": -0.0008,
+   "min": -0.0206,
+   "max": 0.0125
+  },
+  {
+   "event_name": "Creamfields",
+   "day": -7,
+   "mean": 0.0001,
+   "min": -0.0171,
+   "max": 0.0228
+  },
+  {
+   "event_name": "Creamfields",
+   "day": -6,
+   "mean": 0.02,
+   "min": -0.008,
+   "max": 0.0487
+  },
+  {
+   "event_name": "Creamfields",
+   "day": -5,
+   "mean": 0.0235,
+   "min": -0.0226,
+   "max": 0.0678
+  },
+  {
+   "event_name": "Creamfields",
+   "day": -4,
+   "mean": -0.0045,
+   "min": -0.1846,
+   "max": 0.0852
+  },
+  {
+   "event_name": "Creamfields",
+   "day": -3,
+   "mean": -0.022,
+   "min": -0.0902,
+   "max": 0.0146
+  },
+  {
+   "event_name": "Creamfields",
+   "day": -2,
+   "mean": 0.0099,
+   "min": -0.0035,
+   "max": 0.0195
+  },
+  {
+   "event_name": "Creamfields",
+   "day": -1,
+   "mean": 0.0224,
+   "min": -0.0076,
+   "max": 0.0481
+  },
+  {
+   "event_name": "Creamfields",
+   "day": 0,
+   "mean": -0.0241,
+   "min": -0.1198,
+   "max": 0.0551
+  },
+  {
+   "event_name": "Creamfields",
+   "day": 1,
+   "mean": -0.018,
+   "min": -0.0437,
+   "max": 0.0119
+  },
+  {
+   "event_name": "Creamfields",
+   "day": 2,
+   "mean": 0.0546,
+   "min": 0.0078,
+   "max": 0.1339
+  },
+  {
+   "event_name": "Creamfields",
+   "day": 3,
+   "mean": 0.0696,
+   "min": 0.0356,
+   "max": 0.161
+  },
+  {
+   "event_name": "Creamfields",
+   "day": 4,
+   "mean": 0.0966,
+   "min": -0.0089,
+   "max": 0.1515
+  },
+  {
+   "event_name": "Creamfields",
+   "day": 5,
+   "mean": 0.0367,
+   "min": 0.0249,
+   "max": 0.0481
+  },
+  {
+   "event_name": "Creamfields",
+   "day": 6,
+   "mean": 0.0424,
+   "min": 0.0362,
+   "max": 0.0537
+  },
+  {
+   "event_name": "Creamfields",
+   "day": 7,
+   "mean": 0.0551,
+   "min": 0.0374,
+   "max": 0.0649
+  },
+  {
+   "event_name": "Creamfields",
+   "day": 8,
+   "mean": 0.0298,
+   "min": 0.0134,
+   "max": 0.0484
+  },
+  {
+   "event_name": "Creamfields",
+   "day": 9,
+   "mean": 0.2216,
+   "min": 0.0336,
+   "max": 0.751
+  },
+  {
+   "event_name": "Creamfields",
+   "day": 10,
+   "mean": 0.1406,
+   "min": -0.0361,
+   "max": 0.5395
+  },
+  {
+   "event_name": "Download Festival",
+   "day": -7,
+   "mean": -0.0373,
+   "min": -0.132,
+   "max": 0.0331
+  },
+  {
+   "event_name": "Download Festival",
+   "day": -6,
+   "mean": 0.0035,
+   "min": -0.1041,
+   "max": 0.0694
+  },
+  {
+   "event_name": "Download Festival",
+   "day": -5,
+   "mean": -0.0862,
+   "min": -0.2945,
+   "max": -0.0009
+  },
+  {
+   "event_name": "Download Festival",
+   "day": -4,
+   "mean": -0.0643,
+   "min": -0.2704,
+   "max": 0.0467
+  },
+  {
+   "event_name": "Download Festival",
+   "day": -3,
+   "mean": 0.0285,
+   "min": 0.0182,
+   "max": 0.0377
+  },
+  {
+   "event_name": "Download Festival",
+   "day": -2,
+   "mean": 0.0522,
+   "min": 0.0366,
+   "max": 0.074
+  },
+  {
+   "event_name": "Download Festival",
+   "day": -1,
+   "mean": -0.0017,
+   "min": -0.0392,
+   "max": 0.0613
+  },
+  {
+   "event_name": "Download Festival",
+   "day": 0,
+   "mean": -0.006,
+   "min": -0.1218,
+   "max": 0.0623
+  },
+  {
+   "event_name": "Download Festival",
+   "day": 1,
+   "mean": 0.0577,
+   "min": 0.0401,
+   "max": 0.079
+  },
+  {
+   "event_name": "Download Festival",
+   "day": 2,
+   "mean": 0.0345,
+   "min": -0.0809,
+   "max": 0.1007
+  },
+  {
+   "event_name": "Download Festival",
+   "day": 3,
+   "mean": -0.0505,
+   "min": -0.2673,
+   "max": 0.0907
+  },
+  {
+   "event_name": "Download Festival",
+   "day": 4,
+   "mean": 0.0269,
+   "min": 0.0035,
+   "max": 0.0479
+  },
+  {
+   "event_name": "Download Festival",
+   "day": 5,
+   "mean": 0.0058,
+   "min": -0.0246,
+   "max": 0.0408
+  },
+  {
+   "event_name": "Download Festival",
+   "day": 6,
+   "mean": 0.0221,
+   "min": -0.0032,
+   "max": 0.0484
+  },
+  {
+   "event_name": "Download Festival",
+   "day": 7,
+   "mean": 0.0022,
+   "min": -0.0156,
+   "max": 0.0277
+  },
+  {
+   "event_name": "Download Festival",
+   "day": 8,
+   "mean": 0.0029,
+   "min": -0.0242,
+   "max": 0.0304
+  },
+  {
+   "event_name": "Download Festival",
+   "day": 9,
+   "mean": -0.0062,
+   "min": -0.0478,
+   "max": 0.0224
+  },
+  {
+   "event_name": "Download Festival",
+   "day": 10,
+   "mean": 0.0023,
+   "min": -0.0889,
+   "max": 0.0743
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": -7,
+   "mean": -0.0029,
+   "min": -0.0163,
+   "max": 0.007
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": -6,
+   "mean": -0.0146,
+   "min": -0.0579,
+   "max": 0.0421
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": -5,
+   "mean": -0.0094,
+   "min": -0.0506,
+   "max": 0.0622
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": -4,
+   "mean": -0.0837,
+   "min": -0.1612,
+   "max": -0.0396
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": -3,
+   "mean": -0.037,
+   "min": -0.1114,
+   "max": 0.0298
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": -2,
+   "mean": 0.0062,
+   "min": -0.0261,
+   "max": 0.0566
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": -1,
+   "mean": 0.0106,
+   "min": -0.0315,
+   "max": 0.0381
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": 0,
+   "mean": -0.0389,
+   "min": -0.1009,
+   "max": 0.0439
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": 1,
+   "mean": -0.0723,
+   "min": -0.1443,
+   "max": -0.0223
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": 2,
+   "mean": -0.0576,
+   "min": -0.1181,
+   "max": -0.0063
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": 3,
+   "mean": -0.1055,
+   "min": -0.2163,
+   "max": 0.0085
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": 4,
+   "mean": -0.0643,
+   "min": -0.1728,
+   "max": 0.0576
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": 5,
+   "mean": -0.061,
+   "min": -0.0923,
+   "max": 0.0072
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": 6,
+   "mean": -0.0177,
+   "min": -0.0352,
+   "max": -0.0069
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": 7,
+   "mean": -0.0393,
+   "min": -0.0628,
+   "max": -0.0184
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": 8,
+   "mean": -0.0337,
+   "min": -0.101,
+   "max": 0.0521
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": 9,
+   "mean": -0.0376,
+   "min": -0.071,
+   "max": -0.0076
+  },
+  {
+   "event_name": "Glastonbury Festival",
+   "day": 10,
+   "mean": -0.0475,
+   "min": -0.1291,
+   "max": 0.0369
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": -7,
+   "mean": -0.0393,
+   "min": -0.0632,
+   "max": -0.0203
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": -6,
+   "mean": -0.0036,
+   "min": -0.0279,
+   "max": 0.0128
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": -5,
+   "mean": 0.0345,
+   "min": -0.0041,
+   "max": 0.0687
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": -4,
+   "mean": 0.0109,
+   "min": -0.024,
+   "max": 0.0785
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": -3,
+   "mean": 0.0195,
+   "min": 0.0104,
+   "max": 0.0392
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": -2,
+   "mean": 0.0232,
+   "min": 0.0094,
+   "max": 0.0368
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": -1,
+   "mean": 0.0421,
+   "min": 0.0245,
+   "max": 0.0507
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": 0,
+   "mean": 0.0437,
+   "min": -0.0235,
+   "max": 0.0963
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": 1,
+   "mean": 0.0274,
+   "min": 0.0034,
+   "max": 0.0593
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": 2,
+   "mean": 0.0714,
+   "min": -0.0228,
+   "max": 0.1928
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": 3,
+   "mean": 0.1024,
+   "min": 0.0672,
+   "max": 0.1861
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": 4,
+   "mean": 0.0105,
+   "min": 0.0068,
+   "max": 0.0143
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": 5,
+   "mean": 0.0109,
+   "min": -0.0078,
+   "max": 0.047
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": 6,
+   "mean": -0.0258,
+   "min": -0.0472,
+   "max": 0.0178
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": 7,
+   "mean": -0.0083,
+   "min": -0.0413,
+   "max": 0.0195
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": 8,
+   "mean": -0.0193,
+   "min": -0.083,
+   "max": 0.0185
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": 9,
+   "mean": 0.0005,
+   "min": -0.0239,
+   "max": 0.0332
+  },
+  {
+   "event_name": "Goodwood Festival of Speed",
+   "day": 10,
+   "mean": -0.0201,
+   "min": -0.0328,
+   "max": 0.0129
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": -7,
+   "mean": 0.0043,
+   "min": -0.0431,
+   "max": 0.0506
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": -6,
+   "mean": -0.0062,
+   "min": -0.0422,
+   "max": 0.0231
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": -5,
+   "mean": -0.002,
+   "min": -0.05,
+   "max": 0.0769
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": -4,
+   "mean": -0.027,
+   "min": -0.0771,
+   "max": 0.0141
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": -3,
+   "mean": 0.007,
+   "min": -0.0454,
+   "max": 0.0352
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": -2,
+   "mean": 0.0129,
+   "min": -0.0218,
+   "max": 0.0484
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": -1,
+   "mean": 0.0362,
+   "min": -0.0089,
+   "max": 0.063
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": 0,
+   "mean": 0.0303,
+   "min": 0.0045,
+   "max": 0.044
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": 1,
+   "mean": -0.0019,
+   "min": -0.0903,
+   "max": 0.0698
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": 2,
+   "mean": 0.0885,
+   "min": 0.0378,
+   "max": 0.1489
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": 3,
+   "mean": 0.0037,
+   "min": -0.0298,
+   "max": 0.0218
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": 4,
+   "mean": -0.0012,
+   "min": -0.0191,
+   "max": 0.0253
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": 5,
+   "mean": -0.0093,
+   "min": -0.0227,
+   "max": -0.0015
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": 6,
+   "mean": -0.0099,
+   "min": -0.0188,
+   "max": -0.0002
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": 7,
+   "mean": -0.0109,
+   "min": -0.0199,
+   "max": -0.003
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": 8,
+   "mean": -0.0484,
+   "min": -0.125,
+   "max": 0.0471
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": 9,
+   "mean": -0.0807,
+   "min": -0.0911,
+   "max": -0.0674
+  },
+  {
+   "event_name": "Goodwood Revival",
+   "day": 10,
+   "mean": -0.0253,
+   "min": -0.0815,
+   "max": 0.0235
+  },
+  {
+   "event_name": "Grand National",
+   "day": -7,
+   "mean": -0.0173,
+   "min": -0.085,
+   "max": 0.0341
+  },
+  {
+   "event_name": "Grand National",
+   "day": -6,
+   "mean": -0.028,
+   "min": -0.1649,
+   "max": 0.04
+  },
+  {
+   "event_name": "Grand National",
+   "day": -5,
+   "mean": 0.004,
+   "min": -0.0402,
+   "max": 0.0464
+  },
+  {
+   "event_name": "Grand National",
+   "day": -4,
+   "mean": -0.0302,
+   "min": -0.1483,
+   "max": 0.0358
+  },
+  {
+   "event_name": "Grand National",
+   "day": -3,
+   "mean": -0.041,
+   "min": -0.2614,
+   "max": 0.0366
+  },
+  {
+   "event_name": "Grand National",
+   "day": -2,
+   "mean": -0.0282,
+   "min": -0.0934,
+   "max": 0.0331
+  },
+  {
+   "event_name": "Grand National",
+   "day": -1,
+   "mean": -0.0103,
+   "min": -0.0874,
+   "max": 0.0673
+  },
+  {
+   "event_name": "Grand National",
+   "day": 0,
+   "mean": 0.0294,
+   "min": 0.0034,
+   "max": 0.0753
+  },
+  {
+   "event_name": "Grand National",
+   "day": 1,
+   "mean": 0.0648,
+   "min": 0.0422,
+   "max": 0.0841
+  },
+  {
+   "event_name": "Grand National",
+   "day": 2,
+   "mean": 0.0269,
+   "min": -0.0599,
+   "max": 0.0607
+  },
+  {
+   "event_name": "Grand National",
+   "day": 3,
+   "mean": -0.0522,
+   "min": -0.1477,
+   "max": -0.0187
+  },
+  {
+   "event_name": "Grand National",
+   "day": 4,
+   "mean": 0.0625,
+   "min": 0.0083,
+   "max": 0.1248
+  },
+  {
+   "event_name": "Grand National",
+   "day": 5,
+   "mean": -0.0091,
+   "min": -0.0354,
+   "max": 0.0236
+  },
+  {
+   "event_name": "Grand National",
+   "day": 6,
+   "mean": -0.026,
+   "min": -0.0482,
+   "max": -0.0047
+  },
+  {
+   "event_name": "Grand National",
+   "day": 7,
+   "mean": -0.0311,
+   "min": -0.0934,
+   "max": 0.0372
+  },
+  {
+   "event_name": "Grand National",
+   "day": 8,
+   "mean": -0.0169,
+   "min": -0.1299,
+   "max": 0.0693
+  },
+  {
+   "event_name": "Grand National",
+   "day": 9,
+   "mean": -0.1684,
+   "min": -0.3242,
+   "max": -0.0336
+  },
+  {
+   "event_name": "Grand National",
+   "day": 10,
+   "mean": -0.0745,
+   "min": -0.2772,
+   "max": 0.0503
+  }
+ ]
+}

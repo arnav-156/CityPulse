@@ -55,6 +55,11 @@ class Effect:
 
 def _against_placebo(est: float, placebo: np.ndarray) -> dict:
     """Two-sided placebo p-value, and a 95% interval from inverting the placebo distribution."""
+    if np.isnan(est) or len(placebo) < 10:
+        # Comparisons with NaN are all false, which would otherwise yield the smallest p-value.
+        nan = float("nan")
+        return {"estimate": est, "placebo_sd": nan, "p_value": nan, "lo95": nan, "hi95": nan,
+                "n_placebo": len(placebo)}  # fmt: skip
     centred = placebo - np.median(placebo)
     lo, hi = np.quantile(centred, [0.025, 0.975])
     return {
@@ -172,23 +177,29 @@ def moving_festival(
     x0 = _calendar_design(months, list(breaks))
     q, _ = np.linalg.qr(x0)
 
-    def slope(d: pd.Series) -> float:
-        z = window_share(d, months, before, after)
-        z_r, y_r = z - q @ (q.T @ z), y.to_numpy() - q @ (q.T @ y.to_numpy())
+    y_r = y.to_numpy() - q @ (q.T @ y.to_numpy())
+
+    def slope(z: np.ndarray) -> float:
+        z_r = z - q @ (q.T @ z)
         return float(z_r @ y_r / (z_r @ z_r)) if z_r @ z_r > 1e-6 else np.nan
 
-    years = sorted({d.year for d in dates})
-    est = slope(dates)
-    null = []
-    for order in permutations(range(len(dates))):
-        if order == tuple(range(len(dates))):
-            continue
-        moved = [dates.iloc[j].replace(year=yr) for yr, j in zip(years, order, strict=True)]
-        null.append(slope(pd.Series(moved)))
+    n = len(dates)
+    # share[i][j]: regressor contribution if year i had held the festival on year j's date.
+    share = [
+        [window_share(pd.Series([d.replace(year=own.year)]), months, before, after) for d in dates]
+        for own in dates
+    ]
+    same = tuple(range(n))
+    est = slope(sum(share[i][i] for i in same))
+    null = [slope(sum(share[i][j] for i, j in enumerate(o))) for o in permutations(same) if o != same]
     null_a = np.array(null)
     null_a = null_a[~np.isnan(null_a)]
-    p = (1 + (np.abs(null_a) >= abs(est)).sum()) / (1 + len(null_a))
+    p = (1 + (np.abs(null_a) >= abs(est)).sum()) / (1 + len(null_a)) if np.isfinite(est) else np.nan
+    z = sum(share[i][i] for i in same)
+    left = z - q @ (q.T @ z)
     return {"estimate": est, "p_value": float(p), "n_placebo": len(null_a),
+            # Share of the regressor's variation that month-of-year and trend cannot explain.
+            "identifying_share": float(left @ left / ((z - z.mean()) ** 2).sum()),
             "null_sd": float(null_a.std(ddof=1)), "months": len(y)}  # fmt: skip
 
 
