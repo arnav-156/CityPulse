@@ -1,2 +1,3 @@
 source,path,url,sha256,bytes,retrieved_at,licence
+calendars,india_holidays.ics,https://calendar.google.com/calendar/ical/en.indian%23holiday%40group.v.calendar.google.com/public/basic.ics,cb6f812c4107407a449a48c886063a64b85bbc0d6425be47b64b0fe486eb269b,218467,2026-12-26T06:45:05+00:00,"UK: Open Government Licence v3.0. India: public Google calendar, facts only"
 calendars,uk_bank_holidays.json,https://www.gov.uk/bank-holidays.json,d699abfad684b428392302cd9f3fd32f3550ff11ede9e6870954e5ea9046dd2c,20070,2026-12-26T06:31:56+00:00,Open Government Licence v3.0

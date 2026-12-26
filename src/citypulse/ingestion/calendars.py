@@ -8,8 +8,12 @@ from citypulse.ingestion.fetch import fetch
 from citypulse.paths import RAW
 
 SOURCE = "calendars"
-FILES = {"uk_bank_holidays.json": "https://www.gov.uk/bank-holidays.json"}
-LICENCE = "Open Government Licence v3.0"
+FILES = {
+    "uk_bank_holidays.json": "https://www.gov.uk/bank-holidays.json",
+    "india_holidays.ics": "https://calendar.google.com/calendar/ical/"
+    "en.indian%23holiday%40group.v.calendar.google.com/public/basic.ics",
+}
+LICENCE = "UK: Open Government Licence v3.0. India: public Google calendar, facts only"
 
 
 def download() -> list[str]:

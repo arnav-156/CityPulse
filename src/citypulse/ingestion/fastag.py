@@ -212,3 +212,34 @@ def build(workers: int = 6) -> pd.DataFrame:
                 continue
             frames.append(pd.DataFrame(recs).assign(month=month, file=name))
     return pd.concat(frames, ignore_index=True)
+
+
+def plaza_key(name: str) -> str:
+    """Spelling-insensitive identity: 'Akshda TOLL PLAZA' and 'Akshda Toll Plaza' match."""
+    return re.sub(r"\b(toll|fee|plaza)\b|[^a-z0-9]", "", name.lower())
+
+
+def clean(raw: pd.DataFrame) -> pd.DataFrame:
+    """One row per plaza and month.
+
+    * The same month may be published as PDF and Excel; Excel wins.
+    * A plaza moved between offices mid-month appears as two rows, which are summed. Where a name
+      regularly has several rows, those are different plazas and get an office suffix instead.
+    * `total_ok` records whether the classes add up to the printed total.
+    """
+    df = raw.assign(key=raw["plaza"].map(plaza_key))
+    is_xlsx = df["file"].str.endswith("xlsx")
+    df = df[is_xlsx | ~df["month"].isin(df.loc[is_xlsx, "month"].unique())].copy()
+    rows = df.groupby(["key", "month"]).size().groupby("key").median()
+    shared = df["key"].isin(rows[rows > 1].index)
+    df.loc[shared, "key"] += "@" + df.loc[shared, "piu"].str.lower()
+    counts = [f"{c}_cnt" for c in CLASSES]
+    printed = df["total_cnt"].notna()
+    df["total_ok"] = (df[counts].sum(axis=1) == df["total_cnt"]).where(printed)
+    df["total_cnt"] = df["total_cnt"].fillna(df[counts].sum(axis=1))
+    df["total_amt"] = df["total_amt"].fillna(df[[f"{c}_amt" for c in CLASSES]].sum(axis=1))
+    names = df.sort_values("month").groupby("key")[["plaza", "piu", "ro"]].last()
+    out = df.groupby(["key", "month"]).agg(
+        **{v: (v, "sum") for v in VALUES}, source_rows=("file", "size"), total_ok=("total_ok", "min")
+    )
+    return out.reset_index().merge(names, left_on="key", right_index=True)
